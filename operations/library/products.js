@@ -2,6 +2,8 @@
 // Single-page app over products-library.json.
 
 const $ = (id) => document.getElementById(id);
+// Sidebar badges exist on the public page but not in the hub rail: never throw on a missing one.
+const setText = (id, v) => { const el = $(id); if (el) el.textContent = v; };
 
 const escapeHtml = (s) =>
   String(s == null ? '' : s)
@@ -131,15 +133,15 @@ async function bootstrap() {
   await applyContentOverlay();
 
   // Sidebar counts — also fetch the parts library so all 4 tabs show counts
-  $('lighting-count').textContent = (DATA.counts.lighting || 0).toLocaleString();
-  $('hardware-count').textContent = (DATA.counts.hardware || 0).toLocaleString();
+  setText('lighting-count', (DATA.counts.lighting || 0).toLocaleString());
+  setText('hardware-count', (DATA.counts.hardware || 0).toLocaleString());
   fetch(libUrl('parts-library.json'), { cache: 'no-store' })
     .then(r => r.ok ? r.json() : null)
     .then(pl => {
       if (!pl) return;
       const live = (rows) => (rows || []).filter(r => r.status !== 'Inactive').length;
-      $('parts-count').textContent = live(pl.parts).toLocaleString();
-      $('supplies-count').textContent = live(pl.supplies).toLocaleString();
+      setText('parts-count', live(pl.parts).toLocaleString());
+      setText('supplies-count', live(pl.supplies).toLocaleString());
     })
     .catch(() => {});
 
@@ -289,8 +291,8 @@ function renderTypeFilters() {
   if (toggle) toggle.onclick = () => {
     showArchived = !showArchived;
     applyArchivedView();
-    $('lighting-count').textContent = DATA.counts.lighting.toLocaleString();
-    $('hardware-count').textContent = DATA.counts.hardware.toLocaleString();
+    setText('lighting-count', DATA.counts.lighting.toLocaleString());
+    setText('hardware-count', DATA.counts.hardware.toLocaleString());
     if (activeType !== 'all' && !DATA.products.some(p => p.bucket === activeBucket && p.type === activeType)) activeType = 'all';
     updateLead();
     renderTypeFilters();

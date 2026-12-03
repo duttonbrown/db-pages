@@ -3,6 +3,8 @@
 // bubbles, recents, search, click-to-open spec card.
 
 const $ = (id) => document.getElementById(id);
+// Sidebar badges exist on the public page but not in the hub rail: never throw on a missing one.
+const setText = (id, v) => { const el = $(id); if (el) el.textContent = v; };
 const escapeHtml = (s) =>
   String(s == null ? '' : s)
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -41,15 +43,15 @@ async function bootstrap() {
   SUPPLIES.forEach(s => { BY_KEY[keyOf(s)] = s; });
 
   // Sidebar counts — Parts/Supplies from this file, Lighting/Hardware from products
-  $('parts-count').textContent = (DATA.parts || []).filter(p => p.status !== 'Inactive').length.toLocaleString();
-  $('supplies-count').textContent = SUPPLIES.length.toLocaleString();
+  setText('parts-count', (DATA.parts || []).filter(p => p.status !== 'Inactive').length.toLocaleString());
+  setText('supplies-count', SUPPLIES.length.toLocaleString());
   fetch(libUrl('products-library.json'), { cache: 'no-store' })
     .then(r => r.ok ? r.json() : null)
     .then(pl => {
       if (!pl) return;
       const live = (b) => pl.products.filter(p => p.bucket === b && p.status !== 'archived').length;
-      $('nav-lighting-count').textContent = live('lighting').toLocaleString();
-      $('nav-hardware-count').textContent = live('hardware').toLocaleString();
+      setText('nav-lighting-count', live('lighting').toLocaleString());
+      setText('nav-hardware-count', live('hardware').toLocaleString());
     })
     .catch(() => {});
 

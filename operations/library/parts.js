@@ -15,6 +15,8 @@ const LIBRARY_BASE = LIBRARY_CONFIG.base || '';
 const libUrl = (rel) => (rel && LIBRARY_BASE && !/^https?:|^data:/.test(rel)) ? LIBRARY_BASE + rel : rel;
 
 const $ = (id) => document.getElementById(id);
+// Sidebar badges exist on the public page but not in the hub rail: never throw on a missing one.
+const setText = (id, v) => { const el = $(id); if (el) el.textContent = v; };
 const escapeHtml = (s) =>
   String(s == null ? '' : s)
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -49,7 +51,7 @@ function applyInactiveView() {
 function toggleInactive() {
   showInactive = !showInactive;
   applyInactiveView();
-  $('parts-count').textContent = DATA.counts.parts.toLocaleString();
+  setText('parts-count', DATA.counts.parts.toLocaleString());
   $('lib-count').innerHTML = `<b>${DATA.counts.parts}</b> parts · <b>${DATA.counts.glossary}</b> categories`;
   applyFilters();
 }
@@ -362,7 +364,7 @@ async function bootstrap() {
   DATA.glossary.unshift({ id: 'all', name: 'All', abbr: '', definition: '' });
 
   // Sidebar counts — Parts/Supplies from this file, Lighting/Hardware from products
-  $('parts-count').textContent = DATA.counts.parts.toLocaleString();
+  setText('parts-count', DATA.counts.parts.toLocaleString());
   const sideSuppliesCount = $('supplies-count');
   if (sideSuppliesCount) sideSuppliesCount.textContent = (DATA.supplies || []).filter(s => s.status !== 'Inactive').length.toLocaleString();
   fetch(libUrl('products-library.json'), { cache: 'no-store' })
