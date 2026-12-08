@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T12:00:49",
+  "generated_at": "2026-12-08T07:05:49",
   "counts": {
-    "parts": 484,
+    "parts": 485,
     "supplies": 166,
-    "families": 287,
+    "families": 288,
     "glossary": 83,
     "locations": 43,
     "parts_with_location": 192,
-    "parts_with_price": 431
+    "parts_with_price": 432
   },
   "glossary": [
     {
@@ -593,6 +593,27 @@
     }
   ],
   "families": {
+    "42fffa52-4c5b-8158-85df-dc225ece530f": {
+      "part_number": "SW5",
+      "page_id": "42fffa52-4c5b-8158-85df-dc225ece530f",
+      "page_url": "https://app.notion.com/p/SW5-42fffa524c5b815885dfdc225ece530f",
+      "description": "Switch, dimmer, rotary, LED-rated, use with KN1 and CA5-M1",
+      "definition": "A mechanical or electronic device that controls the electrical current, dimming the light or turning it on/off.",
+      "materials": [],
+      "raw_or_prefinished": null,
+      "in_house_processes": [],
+      "vendor": [
+        "Payless4Lighting"
+      ],
+      "glossary": {
+        "id": "2ccffa52-4c5b-8153-8196-e27a9b7ffb8d",
+        "name": "Switch",
+        "abbr": "SW",
+        "definition": "A mechanical or electronic device that controls the electrical current, dimming the light or turning it on/off.",
+        "image": "glossary-images/glossary-Switch.jpg"
+      },
+      "products": []
+    },
     "3fcffa52-4c5b-8198-90f6-f7232659defc": {
       "part_number": "SWR2M",
       "page_id": "3fcffa52-4c5b-8198-90f6-f7232659defc",
@@ -76632,7 +76653,7 @@
       "in_house_processes": [],
       "locations": [],
       "family_id": "2ceffa52-4c5b-8159-9fa8-db692db01d9d",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-07T21:44:00.000Z"
     },
     {
       "part_number": "HO1BL",
@@ -76835,7 +76856,7 @@
       "in_house_processes": [],
       "locations": [],
       "family_id": "2ceffa52-4c5b-81f4-b49f-f8c1500184a5",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-07T21:44:00.000Z"
     },
     {
       "part_number": "HS2RB",
@@ -77515,7 +77536,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-81e1-b939-c83304b20512",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-07T21:44:00.000Z"
     },
     {
       "part_number": "LW4",
@@ -82433,7 +82454,7 @@
       "in_house_processes": [],
       "locations": [],
       "family_id": "2ceffa52-4c5b-8101-9ef4-faeb35ecc960",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-08T13:01:00.000Z"
     },
     {
       "part_number": "SJ2BR",
@@ -82453,7 +82474,7 @@
       "in_house_processes": [],
       "locations": [],
       "family_id": "2ceffa52-4c5b-8101-9ef4-faeb35ecc960",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-08T13:01:00.000Z"
     },
     {
       "part_number": "SJ2NI",
@@ -82473,7 +82494,7 @@
       "in_house_processes": [],
       "locations": [],
       "family_id": "2ceffa52-4c5b-8101-9ef4-faeb35ecc960",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-08T13:01:00.000Z"
     },
     {
       "part_number": "SJ3",
@@ -83484,6 +83505,26 @@
       ],
       "family_id": "2ceffa52-4c5b-813f-9ec0-ff66646d1696",
       "last_edited_at": "2026-12-04T07:30:00.000Z"
+    },
+    {
+      "part_number": "SW5",
+      "page_id": "42fffa52-4c5b-81ff-a612-e12eb55634a3",
+      "page_url": "https://app.notion.com/p/SW5-42fffa524c5b81ffa612e12eb55634a3",
+      "image": null,
+      "finish": null,
+      "status": "Active",
+      "use_2024": 0,
+      "use_2025": 0,
+      "last_ordered": null,
+      "lead_time": "110 in stock on 2026-10-01; beyond that, 90 days",
+      "moq": 100,
+      "reorder_qty": null,
+      "reorder_point": null,
+      "raw_input": null,
+      "in_house_processes": [],
+      "locations": [],
+      "family_id": "42fffa52-4c5b-8158-85df-dc225ece530f",
+      "last_edited_at": "2026-12-07T23:45:00.000Z"
     },
     {
       "part_number": "SWR1F",
@@ -85322,7 +85363,7 @@
           "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
-      "last_edited_at": "2026-12-04T07:35:00.000Z"
+      "last_edited_at": "2026-12-07T21:44:00.000Z"
     },
     {
       "sku": "POW-BO",
@@ -85394,7 +85435,7 @@
           "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
-      "last_edited_at": "2026-12-04T07:33:00.000Z"
+      "last_edited_at": "2026-12-07T21:44:00.000Z"
     },
     {
       "sku": "POW-E",
@@ -88856,6 +88897,9 @@
     }
   },
   "siblings": {
+    "42fffa52-4c5b-8158-85df-dc225ece530f": [
+      "SW5"
+    ],
     "2ceffa52-4c5b-81bd-a5fd-c157a8f91c1d": [
       "CRS5BR-M1",
       "CRS5NI-M1",
