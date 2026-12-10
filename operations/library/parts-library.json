@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T12:00:51",
+  "generated_at": "2026-12-10T07:05:50",
   "counts": {
     "parts": 485,
-    "supplies": 166,
+    "supplies": 174,
     "families": 288,
     "glossary": 83,
     "locations": 43,
@@ -84804,7 +84804,7 @@
           "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
-      "last_edited_at": "2026-12-04T07:35:00.000Z"
+      "last_edited_at": "2026-12-10T02:59:00.000Z"
     },
     {
       "sku": "56986",
@@ -84829,6 +84829,21 @@
         }
       ],
       "last_edited_at": "2026-12-04T07:35:00.000Z"
+    },
+    {
+      "sku": "AAA alkaline",
+      "part_number": "AAA alkaline",
+      "supplier_sku": "",
+      "title": "Batteries, AAA (continuity testers)",
+      "description": "",
+      "page_id": "431ffa52-4c5b-8110-a5e5-d716f9e852d8",
+      "page_url": "https://app.notion.com/p/Batteries-AAA-continuity-testers-431ffa524c5b8110a5e5d716f9e852d8",
+      "image": null,
+      "status": "Active",
+      "type": "Consumables",
+      "reorder_qty": "",
+      "locations": [],
+      "last_edited_at": "2026-12-09T23:50:00.000Z"
     },
     {
       "sku": "BX01",
@@ -85183,6 +85198,21 @@
       "last_edited_at": "2026-12-04T07:35:00.000Z"
     },
     {
+      "sku": "Brother TN229: TN229BK, TN229C, TN229M, TN229Y (high-yield: TN229XL)",
+      "part_number": "Brother TN229: TN229BK, TN229C, TN229M, TN229Y (high-yield: TN229XL)",
+      "supplier_sku": "Amazon B0DG23TL4F (myCartridge TN229XL, compatible)",
+      "title": "Toner Set, Brother TN229 (4 colors)",
+      "description": "",
+      "page_id": "431ffa52-4c5b-8126-b272-f4b0e923c402",
+      "page_url": "https://app.notion.com/p/Toner-Set-Brother-TN229-4-colors-431ffa524c5b8126b272f4b0e923c402",
+      "image": null,
+      "status": "Active",
+      "type": "Consumables",
+      "reorder_qty": "",
+      "locations": [],
+      "last_edited_at": "2026-12-09T23:50:00.000Z"
+    },
+    {
       "sku": "",
       "part_number": "",
       "supplier_sku": "",
@@ -85196,6 +85226,36 @@
       "reorder_qty": "",
       "locations": [],
       "last_edited_at": "2026-12-04T07:35:00.000Z"
+    },
+    {
+      "sku": "CyberPower RB1290X2 (2 x 12 V 9 Ah sealed lead-acid)",
+      "part_number": "CyberPower RB1290X2 (2 x 12 V 9 Ah sealed lead-acid)",
+      "supplier_sku": "",
+      "title": "Battery Cartridge, UPS (CyberPower RB1290X2)",
+      "description": "",
+      "page_id": "431ffa52-4c5b-8167-b103-df4e53f8f052",
+      "page_url": "https://app.notion.com/p/Battery-Cartridge-UPS-CyberPower-RB1290X2-431ffa524c5b8167b103df4e53f8f052",
+      "image": null,
+      "status": "Active",
+      "type": "Consumables",
+      "reorder_qty": "",
+      "locations": [],
+      "last_edited_at": "2026-12-09T23:50:00.000Z"
+    },
+    {
+      "sku": "Dry & Dry 2 lb blue indicating silica gel beads, 3-5 mm",
+      "part_number": "Dry & Dry 2 lb blue indicating silica gel beads, 3-5 mm",
+      "supplier_sku": "Amazon B013L31PQ0",
+      "title": "Desiccant Beads, Air Dryer (blue indicating silica gel, 2 lb)",
+      "description": "",
+      "page_id": "431ffa52-4c5b-8101-afe2-e9ebcd0b5eb3",
+      "page_url": "https://app.notion.com/p/Desiccant-Beads-Air-Dryer-blue-indicating-silica-gel-2-lb-431ffa524c5b8101afe2e9ebcd0b5eb3",
+      "image": null,
+      "status": "Active",
+      "type": "Consumables",
+      "reorder_qty": "",
+      "locations": [],
+      "last_edited_at": "2026-12-09T23:50:00.000Z"
     },
     {
       "sku": "EQP-BTH-CCBF8020",
@@ -85219,7 +85279,22 @@
           "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
-      "last_edited_at": "2026-12-04T07:35:00.000Z"
+      "last_edited_at": "2026-12-09T22:39:00.000Z"
+    },
+    {
+      "sku": "Elkay 51300C",
+      "part_number": "Elkay 51300C",
+      "supplier_sku": "WebstaurantStore 43851300C",
+      "title": "Filter, Drinking Fountain",
+      "description": "",
+      "page_id": "431ffa52-4c5b-8193-8870-c1e24a7d1408",
+      "page_url": "https://app.notion.com/p/Filter-Drinking-Fountain-431ffa524c5b81938870c1e24a7d1408",
+      "image": null,
+      "status": "Active",
+      "type": "Consumables",
+      "reorder_qty": "2",
+      "locations": [],
+      "last_edited_at": "2026-12-09T22:50:00.000Z"
     },
     {
       "sku": "FEIN 31345251010",
@@ -85243,7 +85318,22 @@
           "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
-      "last_edited_at": "2026-12-04T07:35:00.000Z"
+      "last_edited_at": "2026-12-09T22:39:00.000Z"
+    },
+    {
+      "sku": "HP 414A: W2020A black, W2021A cyan, W2022A yellow, W2023A magenta (high-yield: 414X)",
+      "part_number": "HP 414A: W2020A black, W2021A cyan, W2022A yellow, W2023A magenta (high-yield: 414X)",
+      "supplier_sku": "Amazon B0CQP4PNJ7 (compatible 4-pack, FabulousStore)",
+      "title": "Toner Set, HP 414A (4 colors)",
+      "description": "",
+      "page_id": "431ffa52-4c5b-81a9-bc0a-e3dbb2395927",
+      "page_url": "https://app.notion.com/p/Toner-Set-HP-414A-4-colors-431ffa524c5b81a9bc0ae3dbb2395927",
+      "image": null,
+      "status": "Active",
+      "type": "Consumables",
+      "reorder_qty": "",
+      "locations": [],
+      "last_edited_at": "2026-12-09T23:50:00.000Z"
     },
     {
       "sku": "HT1",
@@ -85292,6 +85382,21 @@
         }
       ],
       "last_edited_at": "2026-12-04T07:35:00.000Z"
+    },
+    {
+      "sku": "LE LEMATEC ZN312 inline water separator, 1/4 in NPT",
+      "part_number": "LE LEMATEC ZN312 inline water separator, 1/4 in NPT",
+      "supplier_sku": "Amazon (LE LEMATEC ZN312)",
+      "title": "Filter, Inline Air Dryer (Le Lematec ZN312)",
+      "description": "",
+      "page_id": "431ffa52-4c5b-815e-b98b-fcd2770cac1f",
+      "page_url": "https://app.notion.com/p/Filter-Inline-Air-Dryer-Le-Lematec-ZN312-431ffa524c5b815eb98bfcd2770cac1f",
+      "image": null,
+      "status": "Active",
+      "type": "Consumables",
+      "reorder_qty": "",
+      "locations": [],
+      "last_edited_at": "2026-12-09T23:50:00.000Z"
     },
     {
       "sku": "POW-3",
@@ -87858,6 +87963,21 @@
       "last_edited_at": "2026-12-04T07:35:00.000Z"
     },
     {
+      "sku": "Skat Blast 6011-HI (import HEPA cartridge); USA-made option 6011-HEPA",
+      "part_number": "Skat Blast 6011-HI (import HEPA cartridge); USA-made option 6011-HEPA",
+      "supplier_sku": "TP Tools 6011-HI",
+      "title": "Filter, Sand Blaster Vacuum HEPA (Skat 6011-HI)",
+      "description": "",
+      "page_id": "431ffa52-4c5b-8158-9f68-eac8c008b086",
+      "page_url": "https://app.notion.com/p/Filter-Sand-Blaster-Vacuum-HEPA-Skat-6011-HI-431ffa524c5b81589f68eac8c008b086",
+      "image": null,
+      "status": "Active",
+      "type": "Consumables",
+      "reorder_qty": "",
+      "locations": [],
+      "last_edited_at": "2026-12-09T23:50:00.000Z"
+    },
+    {
       "sku": "TX9",
       "part_number": "TX9",
       "supplier_sku": "TX9 (Home Depot Internet # 202044700, Store SKU # 219861)",
@@ -87894,7 +88014,7 @@
           "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
-      "last_edited_at": "2026-12-04T07:33:00.000Z"
+      "last_edited_at": "2026-12-09T22:39:00.000Z"
     },
     {
       "sku": "Tnuocke (various suppliers)",
@@ -87918,7 +88038,7 @@
           "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
-      "last_edited_at": "2026-12-04T07:35:00.000Z"
+      "last_edited_at": "2026-12-09T22:39:00.000Z"
     },
     {
       "sku": "Various suppliers",
