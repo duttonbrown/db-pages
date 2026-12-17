@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:20:22",
+  "generated_at": "2026-12-17T07:20:26",
   "counts": {
     "products": 311,
     "lighting": 205,
@@ -683,7 +683,7 @@
           "sku": "30403-1",
           "price": "900.00",
           "compare_price": null,
-          "qty": -5,
+          "qty": -6,
           "option1_name": "Finish",
           "option1": "Brass",
           "option2_name": "Configuration",
@@ -5076,7 +5076,7 @@
           "sku": "30605-2B",
           "price": "1100.00",
           "compare_price": null,
-          "qty": 0,
+          "qty": -1,
           "option1_name": "Finish",
           "option1": "Nickel",
           "option2_name": "Color",
@@ -9910,7 +9910,7 @@
           "sku": "30403-2E",
           "price": "900.00",
           "compare_price": null,
-          "qty": -6,
+          "qty": -7,
           "option1_name": "Finish",
           "option1": "Nickel",
           "option2_name": "Color",
@@ -14005,7 +14005,7 @@
           "sku": "30407H-2A",
           "price": "1190.00",
           "compare_price": null,
-          "qty": 0,
+          "qty": -1,
           "option1_name": "Finish",
           "option1": "Nickel",
           "option2_name": "Color",
@@ -30881,7 +30881,7 @@
           "sku": "30502-2BO",
           "price": "1050.00",
           "compare_price": null,
-          "qty": -3,
+          "qty": -4,
           "option1_name": "Finish",
           "option1": "Nickel",
           "option2_name": "Color",
@@ -36134,7 +36134,10 @@
       "bom_role_source": "listing",
       "bom_match": "sku",
       "bom_key": "30404 (C)",
-      "bom_subitem_span": [],
+      "bom_subitem_span": [
+        "30404 (C)",
+        "30404H (C)"
+      ],
       "bom_is_color_row": true,
       "has_color_parts": true,
       "qc": {
@@ -42445,7 +42448,7 @@
           "sku": "30130-6-1",
           "price": "300.00",
           "compare_price": null,
-          "qty": -60,
+          "qty": -61,
           "option1_name": "Finish",
           "option1": "Brass",
           "option2_name": "Configuration",
@@ -43423,98 +43426,98 @@
           "pos": 5
         },
         {
+          "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/color-alegria-flush-mount-four-views-orange-brass.png?v=1797483648",
+          "alt": "Alegria Flush Mount 30 in Orange with Brass hardware, front, side and three-quarter views. Dutton Brown lighting",
+          "pos": 6
+        },
+        {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/products/ISO-51000F-alegria-flush-mount.jpg?v=1747968794",
           "alt": "ISO drawing color Alegria flush mount Dutton Brown lighting",
-          "pos": 6
+          "pos": 7
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/1-alegria-flush-mount-brass-white.jpg?v=1747968794",
           "alt": "brass white color alegria flush mount 30\" dutton brown lighting",
-          "pos": 7
+          "pos": 8
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/2-alegria-flush-mount-brass-chalk.jpg?v=1747968794",
           "alt": "brass chalk color alegria flush mount 30\" dutton brown lighting",
-          "pos": 8
+          "pos": 9
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/3-alegria-flush-mount-brass-bone.jpg?v=1747968794",
           "alt": "brass bone color alegria flush mount 30\" dutton brown lighting",
-          "pos": 9
+          "pos": 10
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/4-alegria-flush-mount-brass-spa.jpg?v=1747968794",
           "alt": "brass spa color alegria flush mount 30\" dutton brown lighting",
-          "pos": 10
+          "pos": 11
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/5-alegria-flush-mount-brass-pythongreen.jpg?v=1747968794",
           "alt": "brass python green color alegria flush mount 30\" dutton brown lighting",
-          "pos": 11
+          "pos": 12
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/6-alegria-flush-mount-brass-lagoon.jpg?v=1747968794",
           "alt": "brass lagoon color alegria flush mount 30\" dutton brown lighting",
-          "pos": 12
+          "pos": 13
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/7-alegria-flush-mount-brass-cobalt.jpg?v=1747968794",
           "alt": "brass cobalt color alegria flush mount 30\" dutton brown lighting",
-          "pos": 13
+          "pos": 14
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/8-alegria-flush-mount-brass-slateblue.jpg?v=1747968794",
           "alt": "brass slate blue color alegria flush mount 30\" dutton brown lighting",
-          "pos": 14
+          "pos": 15
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/9-alegria-flush-mount-brass-ochre.jpg?v=1747968795",
           "alt": "brass ochre color alegria flush mount 30\" dutton brown lighting",
-          "pos": 15
+          "pos": 16
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/10-alegria-flush-mount-brass-orange.jpg?v=1747968795",
           "alt": "brass orange color alegria flush mount 30\" dutton brown lighting",
-          "pos": 16
+          "pos": 17
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/11-alegria-flush-mount-brass-ridinghoodred.jpg?v=1747968795",
           "alt": "brass riding hood red color alegria flush mount 30\" dutton brown lighting",
-          "pos": 17
+          "pos": 18
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/12-alegria-flush-mount-brass-barely.jpg?v=1747968795",
           "alt": "brass barely color alegria flush mount 30\" dutton brown lighting",
-          "pos": 18
+          "pos": 19
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/13-alegria-flush-mount-brass-black.jpg?v=1747968795",
           "alt": "brass black color alegria flush mount 30\" dutton brown lighting",
-          "pos": 19
+          "pos": 20
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/1-alegria-flush-mount-nickel-white.jpg?v=1747968795",
           "alt": "nickel white color alegria flush mount 30\" dutton brown lighting",
-          "pos": 20
+          "pos": 21
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/2-alegria-flush-mount-nickel-chalk.jpg?v=1747968795",
           "alt": "nickel chalk color alegria flush mount 30\" dutton brown lighting",
-          "pos": 21
+          "pos": 22
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/3-alegria-flush-mount-nickel-bone.jpg?v=1747968795",
           "alt": "nickel bone color alegria flush mount 30\" dutton brown lighting",
-          "pos": 22
+          "pos": 23
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/4-alegria-flush-mount-nickel-spa.jpg?v=1747968795",
           "alt": "nickel spa color alegria flush mount 30\" dutton brown lighting",
-          "pos": 23
-        },
-        {
-          "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/5-alegria-flush-mount-nickel-pythongreen.jpg?v=1747968795",
-          "alt": "nickel python green color alegria flush mount 30\" dutton brown lighting",
           "pos": 24
         }
       ],
@@ -43956,7 +43959,7 @@
           "sku": "51000F-2H",
           "price": "1800.00",
           "compare_price": null,
-          "qty": -1,
+          "qty": -2,
           "option1_name": "Finish",
           "option1": "Nickel",
           "option2_name": "Color",
@@ -50501,108 +50504,108 @@
           "pos": 3
         },
         {
+          "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/color-big-status-globe-flush-mount-42-four-views-riding-hood-brass.png?v=1797483667",
+          "alt": "Big Status Flush Mount 42 in Riding Hood with Brass hardware, front, side and three-quarter views. Dutton Brown lighting",
+          "pos": 4
+        },
+        {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/ISO-30407F-big-status-flush-mount-update.jpg?v=1754622538",
           "alt": "ISO drawing Big Status Flush Mount Lighting Dutton Brown",
-          "pos": 4
+          "pos": 5
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/products/30407_BIG_STATUS_GLOBE_FLUSH_MOUNT_872cc42b-5284-4881-821e-965a34eb5a38.jpg?v=1754622538",
           "alt": "Elevation drawing color Big Status flush mount 42\" Dutton Brown lighting",
-          "pos": 5
+          "pos": 6
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/1-big-status-flush-mount-brass-white-1.jpg?v=1795537598",
           "alt": "Brass and white color Big Status flush mount Dutton Brown lighting",
-          "pos": 6
+          "pos": 7
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/0-big-status-flush-mount-brass-chalk-1.jpg?v=1795537600",
           "alt": "Brass and chalk color Big Status flush mount Dutton Brown lighting",
-          "pos": 7
+          "pos": 8
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/2-big-status-flush-mount-brass-bone-1.jpg?v=1795537601",
           "alt": "Brass and bone color Big Status flush mount Dutton Brown lighting",
-          "pos": 8
+          "pos": 9
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/3-big-status-flush-mount-brass-spa-1.jpg?v=1795537603",
           "alt": "Brass and spa color Big Status flush mount Dutton Brown lighting",
-          "pos": 9
+          "pos": 10
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/4-big-status-flush-mount-brass-python-green-1.jpg?v=1795537605",
           "alt": "Brass and python green color Big Status flush mount Dutton Brown lighting",
-          "pos": 10
+          "pos": 11
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/5-big-status-flush-mount-brass-lagoon-1.jpg?v=1795537607",
           "alt": "Brass and lagoon color Big Status flush mount Dutton Brown lighting",
-          "pos": 11
+          "pos": 12
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/6-big-status-flush-mount-brass-cobalt-1.jpg?v=1795537609",
           "alt": "Brass and cobalt color Big Status flush mount Dutton Brown lighting",
-          "pos": 12
+          "pos": 13
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/7-big-status-flush-mount-brass-slate-blue-1.jpg?v=1795537610",
           "alt": "Brass and slate blue color Big Status flush mount Dutton Brown lighting",
-          "pos": 13
+          "pos": 14
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/8-big-status-flush-mount-brass-ochre-1.jpg?v=1795537612",
           "alt": "Brass and ochre color Big Status flush mount Dutton Brown lighting",
-          "pos": 14
+          "pos": 15
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/9-big-status-flush-mount-brass-orange-1.jpg?v=1795537614",
           "alt": "Brass and orange color Big Status flush mount Dutton Brown lighting",
-          "pos": 15
+          "pos": 16
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/10-big-status-flush-mount-brass-red-1.jpg?v=1795537616",
           "alt": "Brass and riding hood red color Big Status flush mount Dutton Brown lighting",
-          "pos": 16
+          "pos": 17
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/11.5-big-status-flush-mount-brass-pinkaboo-1.jpg?v=1795537618",
           "alt": "Brass and pinkaboo color Big Status flush mount Dutton Brown lighting",
-          "pos": 17
+          "pos": 18
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/11.5-big-status-flush-mount-nickel-pinkaboo-1.jpg?v=1795537667",
           "alt": "Nickel and pinkaboo color Big Status flush mount Dutton Brown lighting",
-          "pos": 18
+          "pos": 19
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/11.5-big-status-flush-mount-black-pinkaboo-1.jpg?v=1795537574",
           "alt": "Black and pinkaboo color Big Status flush mount Dutton Brown lighting",
-          "pos": 19
+          "pos": 20
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/11-big-status-flush-mount-brass-barely-1.jpg?v=1795537620",
           "alt": "Brass and barely color Big Status flush mount Dutton Brown lighting",
-          "pos": 20
+          "pos": 21
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/12-big-status-flush-mount-brass-black-1.jpg?v=1795537623",
           "alt": "Brass and black color Big Status flush mount Dutton Brown lighting",
-          "pos": 21
+          "pos": 22
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/1-big-status-flush-mount-nickel-white-1.jpg?v=1795537644",
           "alt": "Nickel and white color Big Status flush mount Dutton Brown lighting",
-          "pos": 22
+          "pos": 23
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/0-big-status-flush-mount-nickel-chalk-1.jpg?v=1795537647",
           "alt": "nickel and chalk color Big Status flush mount Dutton Brown lighting",
-          "pos": 23
-        },
-        {
-          "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/2-big-status-flush-mount-nickel-bone-1.jpg?v=1795537650",
-          "alt": "Nickel and bone color Big Status flush mount Dutton Brown lighting",
           "pos": 24
         }
       ],
@@ -60789,7 +60792,10 @@
       "bom_role_source": "listing",
       "bom_match": "sku",
       "bom_key": "30130-10 (C)",
-      "bom_subitem_span": [],
+      "bom_subitem_span": [
+        "30130-10 (C)",
+        "30130H-10 (C)"
+      ],
       "bom_is_color_row": true,
       "has_color_parts": true,
       "qc": {
@@ -65938,7 +65944,10 @@
       "bom_role_source": "listing",
       "bom_match": "sku",
       "bom_key": "30130-8 (C)",
-      "bom_subitem_span": [],
+      "bom_subitem_span": [
+        "30130-8 (C)",
+        "30130H-8 (C)"
+      ],
       "bom_is_color_row": true,
       "has_color_parts": true,
       "qc": {
@@ -77893,7 +77902,7 @@
           "sku": "50131-12-2F",
           "price": "320.00",
           "compare_price": null,
-          "qty": -46,
+          "qty": -47,
           "option1_name": "Finish",
           "option1": "Nickel",
           "option2_name": "Color",
@@ -89215,103 +89224,103 @@
           "pos": 4
         },
         {
+          "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/color-maxo-flush-mount-13-four-views-lagoon-brass.png?v=1797477404",
+          "alt": "Maxo Flush Mount 13 in Lagoon with Brass hardware, front, side and three-quarter views. Dutton Brown lighting",
+          "pos": 5
+        },
+        {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/maxo-flush-8_13-size-comparison-1_c7fc1155-fabd-4058-ad42-2bf08599757d.jpg?v=1774971505",
           "alt": "maxo flush mount size comparison 8\" vs. 13\" lighting dutton brown",
-          "pos": 5
+          "pos": 6
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/ISO-40131-Maxo-Flush-Mount.jpg?v=1757354756",
           "alt": "ISO drawing Maxo Flush Mount lighting Dutton Brown",
-          "pos": 6
+          "pos": 7
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/1-maxo-flush-mount-brass-white.jpg?v=1757354756",
           "alt": "brass and white maxo color flush mount dutton brown lighting",
-          "pos": 7
+          "pos": 8
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/2-maxo-flush-mount-brass-chalk.jpg?v=1757354756",
           "alt": "brass and chalk maxo color flush mount dutton brown lighting",
-          "pos": 8
+          "pos": 9
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/3-maxo-flush-mount-brass-bone.jpg?v=1757354756",
           "alt": "brass and bone maxo color flush mount dutton brown lighting",
-          "pos": 9
+          "pos": 10
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/4-maxo-flush-mount-brass-spa.jpg?v=1757354756",
           "alt": "brass and spa maxo color flush mount dutton brown lighting",
-          "pos": 10
+          "pos": 11
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/5-maxo-flush-mount-brass-pythongreen.jpg?v=1757354756",
           "alt": "brass and python green maxo color flush mount dutton brown lighting",
-          "pos": 11
+          "pos": 12
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/6-maxo-flush-mount-brass-lagoon.jpg?v=1757354756",
           "alt": "brass and lagoon maxo color flush mount dutton brown lighting",
-          "pos": 12
+          "pos": 13
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/7-maxo-flush-mount-brass-cobalt.jpg?v=1757354756",
           "alt": "brass and cobalt maxo color flush mount dutton brown lighting",
-          "pos": 13
+          "pos": 14
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/8-maxo-flush-mount-brass-slateblue.jpg?v=1757354756",
           "alt": "brass and slate blue maxo color flush mount dutton brown lighting",
-          "pos": 14
+          "pos": 15
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/9-maxo-flush-mount-brass-ochre.jpg?v=1757354756",
           "alt": "brass and ochre maxo color flush mount dutton brown lighting",
-          "pos": 15
+          "pos": 16
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/10-maxo-flush-mount-brass-orange.jpg?v=1757354756",
           "alt": "brass and orange maxo color flush mount dutton brown lighting",
-          "pos": 16
+          "pos": 17
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/11-maxo-flush-mount-brass-ridinghoodred.jpg?v=1757354756",
           "alt": "brass and riding hood red maxo color flush mount dutton brown lighting",
-          "pos": 17
+          "pos": 18
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/12-maxo-flush-mount-brass-barely.jpg?v=1757354756",
           "alt": "brass and barely maxo color flush mount dutton brown lighting",
-          "pos": 18
+          "pos": 19
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/13-maxo-flush-mount-brass-black.jpg?v=1757354756",
           "alt": "brass and black maxo color flush mount dutton brown lighting",
-          "pos": 19
+          "pos": 20
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/1-maxo-flush-mount-nickel-white.jpg?v=1757354756",
           "alt": "nickel and white maxo color flush mount dutton brown lighting",
-          "pos": 20
+          "pos": 21
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/2-maxo-flush-mount-nickel-chalk.jpg?v=1757354756",
           "alt": "nickel and chalk maxo color flush mount dutton brown lighting",
-          "pos": 21
+          "pos": 22
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/3-maxo-flush-mount-nickel-bone.jpg?v=1757354756",
           "alt": "nickel and bone maxo color flush mount dutton brown lighting",
-          "pos": 22
+          "pos": 23
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/4-maxo-flush-mount-nickel-spa.jpg?v=1757354756",
           "alt": "nickel and spa maxo color flush mount dutton brown lighting",
-          "pos": 23
-        },
-        {
-          "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/5-maxo-flush-mount-nickel-pythongreen.jpg?v=1757354756",
-          "alt": "nickel and python green maxo color flush mount dutton brown lighting",
           "pos": 24
         }
       ],
@@ -90363,98 +90372,98 @@
           "pos": 5
         },
         {
+          "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/color-maxo-flush-mount-8-four-views-lagoon-nickel.png?v=1797477423",
+          "alt": "Maxo Flush Mount 8 in Lagoon with Nickel hardware, front, side and three-quarter views. Dutton Brown lighting",
+          "pos": 6
+        },
+        {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/maxo-flush-8_13-size-comparison-1.jpg?v=1775636712",
           "alt": "maxo flush mount size comparison 8\" vs. 13\" lighting dutton brown",
-          "pos": 6
+          "pos": 7
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/ISO-40131-8-Maxo-Flush-Mount.jpg?v=1758205922",
           "alt": "ISO drawing Maxo Flush Mount 8\" lighting Dutton Brown",
-          "pos": 7
+          "pos": 8
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/1-maxo-flush-mount-8-brass-white.jpg?v=1747967601",
           "alt": "brass white maxo color flush mount 8\" dutton brown lighting",
-          "pos": 8
+          "pos": 9
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/2-maxo-flush-mount-8-brass-chalk.jpg?v=1747967601",
           "alt": "brass chalk maxo color flush mount 8\" dutton brown lighting",
-          "pos": 9
+          "pos": 10
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/3-maxo-flush-mount-8-brass-bone.jpg?v=1747967602",
           "alt": "brass bone maxo color flush mount 8\" dutton brown lighting",
-          "pos": 10
+          "pos": 11
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/4-maxo-flush-mount-8-brass-spa.jpg?v=1747967602",
           "alt": "brass spa maxo color flush mount 8\" dutton brown lighting",
-          "pos": 11
+          "pos": 12
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/5-maxo-flush-mount-8-brass-pythongreen.jpg?v=1747967602",
           "alt": "brass python green maxo color flush mount 8\" dutton brown lighting",
-          "pos": 12
+          "pos": 13
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/6-maxo-flush-mount-8-brass-lagoon_19e961ae-17c5-4af4-ac29-eb3e41b6f61c.jpg?v=1747967602",
           "alt": "brass lagoon maxo color flush mount 8\" dutton brown lighting",
-          "pos": 13
+          "pos": 14
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/7-maxo-flush-mount-8-brass-cobalt.jpg?v=1747967602",
           "alt": "brass cobalt maxo color flush mount 8\" dutton brown lighting",
-          "pos": 14
+          "pos": 15
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/8-maxo-flush-mount-8-brass-slateblue.jpg?v=1747967602",
           "alt": "brass slate blue maxo color flush mount 8\" dutton brown lighting",
-          "pos": 15
+          "pos": 16
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/9-maxo-flush-mount-8-brass-ochre.jpg?v=1747967602",
           "alt": "brass ochre maxo color flush mount 8\" dutton brown lighting",
-          "pos": 16
+          "pos": 17
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/10-maxo-flush-mount-8-brass-orange.jpg?v=1747967602",
           "alt": "brass orange maxo color flush mount 8\" dutton brown lighting",
-          "pos": 17
+          "pos": 18
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/11-maxo-flush-mount-8-brass-ridinghoodred.jpg?v=1747967602",
           "alt": "brass riding hood red maxo color flush mount 8\" dutton brown lighting",
-          "pos": 18
+          "pos": 19
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/12-maxo-flush-mount-8-brass-barely.jpg?v=1747967602",
           "alt": "brass barely maxo color flush mount 8\" dutton brown lighting",
-          "pos": 19
+          "pos": 20
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/13-maxo-flush-mount-8-brass-white.jpg?v=1747967602",
           "alt": "brass black maxo color flush mount 8\" dutton brown lighting",
-          "pos": 20
+          "pos": 21
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/1-maxo-flush-mount-8-nickel-white.jpg?v=1747967602",
           "alt": "nickel white maxo color flush mount 8\" dutton brown lighting",
-          "pos": 21
+          "pos": 22
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/2-maxo-flush-mount-8-nickel-chalk.jpg?v=1747967603",
           "alt": "nickel chalk maxo color flush mount 8\" dutton brown lighting",
-          "pos": 22
+          "pos": 23
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/3-maxo-flush-mount-8-nickel-bone.jpg?v=1747967603",
           "alt": "nickel bone maxo color flush mount 8\" dutton brown lighting",
-          "pos": 23
-        },
-        {
-          "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/4-maxo-flush-mount-8-nickel-spa.jpg?v=1747967603",
-          "alt": "nickel spa maxo color flush mount 8\" dutton brown lighting",
           "pos": 24
         }
       ],
@@ -100875,108 +100884,108 @@
           "pos": 3
         },
         {
+          "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/color-status-globe-flush-mount-35-four-views-lagoon-brass.png?v=1797483686",
+          "alt": "Status Flush Mount 35 in Lagoon with Brass hardware, front, side and three-quarter views. Dutton Brown lighting",
+          "pos": 4
+        },
+        {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/ISO-30405F-status-flush-mount-update.jpg?v=1754622166",
           "alt": "ISO drawing Status Flush Mount Lighting Dutton Brown",
-          "pos": 4
+          "pos": 5
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/products/30405F_STATUS_GLOBE_FLUSH_MOUNT_43e741f7-7c6c-4d72-8429-8ffd1e67547c.png?v=1754622166",
           "alt": "Elevation drawing color Status flush mount Dutton Brown lighting",
-          "pos": 5
+          "pos": 6
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/1-status-flush-mount-brass-white-1.jpg?v=1795537458",
           "alt": "Brass and white color Status flush mount Dutton Brown lighting",
-          "pos": 6
+          "pos": 7
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/0-status-flush-mount-brass-chalk-1.jpg?v=1795537460",
           "alt": "Brass and chalk status globe flush mount dutton brown lighting",
-          "pos": 7
+          "pos": 8
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/2-status-flush-mount-brass-bone-1.jpg?v=1795537462",
           "alt": "Brass and bone color Status flush mount Dutton Brown lighting",
-          "pos": 8
+          "pos": 9
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/3-status-flush-mount-brass-spa-1.jpg?v=1795537464",
           "alt": "Brass and spa color Status flush mount Dutton Brown lighting",
-          "pos": 9
+          "pos": 10
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/4-status-flush-mount-brass-python-green-1.jpg?v=1795537465",
           "alt": "Brass and python green color Status flush mount Dutton Brown lighting",
-          "pos": 10
+          "pos": 11
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/5-status-flush-mount-brass-lagoon-1.jpg?v=1795537467",
           "alt": "Brass and lagoon color Status flush mount Dutton Brown lighting",
-          "pos": 11
+          "pos": 12
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/6-status-flush-mount-brass-slate-blue-1.jpg?v=1795537471",
           "alt": "Brass and slate blue color Status flush mount Dutton Brown lighting",
-          "pos": 12
+          "pos": 13
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/7-status-flush-mount-brass-cobalt-1.jpg?v=1795537469",
           "alt": "Brass and cobalt color Status flush mount Dutton Brown lighting",
-          "pos": 13
+          "pos": 14
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/8-status-flush-mount-brass-ochre-1.jpg?v=1795537473",
           "alt": "Brass and ochre color Status flush mount Dutton Brown lighting",
-          "pos": 14
+          "pos": 15
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/9-status-flush-mount-brass-orange-1.jpg?v=1795537475",
           "alt": "Brass and orange color Status flush mount Dutton Brown lighting",
-          "pos": 15
+          "pos": 16
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/10-status-flush-mount-brass-riding-hood-red-1.jpg?v=1795537477",
           "alt": "Brass and riding hood red color Status flush mount Dutton Brown lighting",
-          "pos": 16
+          "pos": 17
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/11.5-status-flush-mount-brass-pinkaboo-1_b7d379be-f0db-4250-9b03-38cf561cc0ab.jpg?v=1795537479",
           "alt": "Brass and pinkaboo color Status flush mount Dutton Brown lighting",
-          "pos": 17
+          "pos": 18
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/11.5-status-flush-mount-nickel-pinkaboo-1.jpg?v=1795537524",
           "alt": "Nickel and pinkaboo color Status flush mount Dutton Brown lighting",
-          "pos": 18
+          "pos": 19
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/11.5-status-flush-mount-black-pinkaboo-1.jpg?v=1795537431",
           "alt": "Black and pinkaboo color Status flush mount Dutton Brown lighting",
-          "pos": 19
+          "pos": 20
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/11-status-flush-mount-brass-barely-1.jpg?v=1795537480",
           "alt": "Brass and barely color Status flush mount Dutton Brown lighting",
-          "pos": 20
+          "pos": 21
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/12-status-flush-mount-brass-black-1.jpg?v=1795537482",
           "alt": "Brass and black color Status flush mount Dutton Brown lighting",
-          "pos": 21
+          "pos": 22
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/1-status-flush-mount-nickel-white-1.jpg?v=1795537502",
           "alt": "Nickel and white color Status flush mount Dutton Brown lighting",
-          "pos": 22
+          "pos": 23
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/0-status-flush-mount-nickel-chalk-1.jpg?v=1795537504",
           "alt": "Nickel and chalk status globe flush mount dutton brown lighting",
-          "pos": 23
-        },
-        {
-          "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/2-status-flush-mount-nickel-bone-1.jpg?v=1795537505",
-          "alt": "Nickel and bone color Status flush mount Dutton Brown lighting",
           "pos": 24
         }
       ],
@@ -106188,7 +106197,10 @@
       "bom_role_source": "listing",
       "bom_match": "sku",
       "bom_key": "30404F (C)",
-      "bom_subitem_span": [],
+      "bom_subitem_span": [
+        "30404F (C)",
+        "30404FH (C)"
+      ],
       "bom_is_color_row": true,
       "has_color_parts": true,
       "qc": {
@@ -181935,24 +181947,29 @@
           "pos": 7
         },
         {
+          "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/cap-globe-sconce-ii-6-four-views-white-nickel.png?v=1797483629",
+          "alt": "Cap Double Sconce 6 in White with Nickel hardware, front, side and three-quarter views. Dutton Brown lighting",
+          "pos": 8
+        },
+        {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/ISO-30220-Cap-Double-Globe-Sconce-6_446f5c94-279e-49fc-a1df-d8481619b448.jpg?v=1776530524",
           "alt": "ISO drawing Cap Double sconce 6\" Dutton Brown lighting",
-          "pos": 8
+          "pos": 9
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/cap-double-sconce-6-brass-brass.jpg?v=1776530524",
           "alt": "brass cap double sconce 6\" dutton brown lighting",
-          "pos": 9
+          "pos": 10
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/cap-double-sconce-6-nickel-nickel.jpg?v=1776530524",
           "alt": "nickel cap double sconce 6\" dutton brown lighting",
-          "pos": 10
+          "pos": 11
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/13-cap-double-sconce-6-black-black_84f760f3-1bec-407a-83cf-4bf17020076f.jpg?v=1776530524",
           "alt": "black cap double sconce 6\" dutton brown lighting",
-          "pos": 11
+          "pos": 12
         }
       ],
       "url": "https://www.duttonbrown.com/products/cap-globe-sconce-ii-6",
@@ -193587,7 +193604,7 @@
           "sku": "40120S-6-2I",
           "price": "360.00",
           "compare_price": null,
-          "qty": 0,
+          "qty": -2,
           "option1_name": "Finish",
           "option1": "Nickel",
           "option2_name": "Color",
@@ -194570,7 +194587,7 @@
           "sku": "40120-0-1F",
           "price": "270.00",
           "compare_price": null,
-          "qty": -32,
+          "qty": -34,
           "option1_name": "Finish",
           "option1": "Brass",
           "option2_name": "Color",
@@ -200976,7 +200993,7 @@
           "sku": "30220-3E",
           "price": "390.00",
           "compare_price": null,
-          "qty": -4,
+          "qty": -5,
           "option1_name": "Finish",
           "option1": "Black",
           "option2_name": "Color",
@@ -213140,7 +213157,7 @@
           "sku": "30321-2I",
           "price": "600.00",
           "compare_price": null,
-          "qty": -34,
+          "qty": -35,
           "option1_name": "Finish",
           "option1": "Nickel",
           "option2_name": "Color",
@@ -213971,7 +213988,7 @@
           "sku": "30223-2BO",
           "price": "530.00",
           "compare_price": null,
-          "qty": -27,
+          "qty": -29,
           "option1_name": "Finish",
           "option1": "Nickel",
           "option2_name": "Color",
@@ -214083,7 +214100,7 @@
           "sku": "30223-1D",
           "price": "530.00",
           "compare_price": null,
-          "qty": -61,
+          "qty": -62,
           "option1_name": "Finish",
           "option1": "Brass",
           "option2_name": "Color",
@@ -224349,7 +224366,7 @@
           "sku": "60226-11-2H",
           "price": "300.00",
           "compare_price": null,
-          "qty": -28,
+          "qty": -30,
           "option1_name": "Finish",
           "option1": "Nickel",
           "option2_name": "Color",
@@ -235908,7 +235925,7 @@
           "sku": "60124-0-1E",
           "price": "260.00",
           "compare_price": null,
-          "qty": -9,
+          "qty": -10,
           "option1_name": "Finish",
           "option1": "Brass",
           "option2_name": "Color",
@@ -235992,7 +236009,7 @@
           "sku": "60124-0-1H",
           "price": "260.00",
           "compare_price": null,
-          "qty": -17,
+          "qty": -18,
           "option1_name": "Finish",
           "option1": "Brass",
           "option2_name": "Color",
@@ -260403,7 +260420,7 @@
           "sku": "H32-12-1D",
           "price": "65.00",
           "compare_price": null,
-          "qty": -32,
+          "qty": -34,
           "option1_name": "Size",
           "option1": "12\" (C-C 10\")",
           "option2_name": "Color",
@@ -265184,7 +265201,7 @@
           "sku": "H27-1I",
           "price": "30.00",
           "compare_price": null,
-          "qty": 0,
+          "qty": -3,
           "option1_name": "Finish",
           "option1": "Brass",
           "option2_name": "Color",
@@ -265268,7 +265285,7 @@
           "sku": "H27-1Q",
           "price": "30.00",
           "compare_price": null,
-          "qty": -14,
+          "qty": -16,
           "option1_name": "Finish",
           "option1": "Brass",
           "option2_name": "Color",
@@ -278597,7 +278614,7 @@
           "sku": "H10-3E",
           "price": "30.00",
           "compare_price": null,
-          "qty": -2,
+          "qty": -3,
           "option1_name": "Finish",
           "option1": "Black",
           "option2_name": "Color",
@@ -292959,24 +292976,29 @@
           "pos": 3
         },
         {
+          "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/head-towel-bar-18-four-views-all-black.png?v=1797483705",
+          "alt": "Head Towel Bar 18 in All Black, front, side and three-quarter views. Dutton Brown hardware",
+          "pos": 4
+        },
+        {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/ISO-H52-18-Head-Towel-Bar.jpg?v=1793757019",
           "alt": "ISO drawing Head Towel Bar 18\" with measurements, Dutton Brown lighting",
-          "pos": 4
+          "pos": 5
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/head-towel-bar-18-brass.jpg?v=1793674832",
           "alt": "Brass Head Towel Bar 18\" Dutton Brown hardware",
-          "pos": 5
+          "pos": 6
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/head-towel-bar-18-nickel.jpg?v=1793674832",
           "alt": "Nickel Head Towel Bar 18\" Dutton Brown hardware",
-          "pos": 6
+          "pos": 7
         },
         {
           "src": "https://cdn.shopify.com/s/files/1/0229/6239/files/head-towel-bar-18-black.jpg?v=1793674832",
           "alt": "Black Head Towel Bar 18\" Dutton Brown hardware",
-          "pos": 7
+          "pos": 8
         }
       ],
       "url": "https://www.duttonbrown.com/products/head-towel-bar-18",
@@ -297372,7 +297394,7 @@
           "sku": "H60-36-1",
           "price": "240.00",
           "compare_price": null,
-          "qty": -156,
+          "qty": -157,
           "option1_name": "Finish",
           "option1": "Brass",
           "option2_name": "",
@@ -298596,7 +298618,7 @@
           "sku": "SAC-ALL",
           "price": "24.00",
           "compare_price": null,
-          "qty": -3273,
+          "qty": -3274,
           "option1_name": "Color",
           "option1": "All Colors",
           "option2_name": "",
@@ -298666,7 +298688,7 @@
           "sku": "SAC-PG",
           "price": "2.00",
           "compare_price": null,
-          "qty": -359,
+          "qty": -360,
           "option1_name": "Color",
           "option1": "Python Green",
           "option2_name": "",
@@ -298722,7 +298744,7 @@
           "sku": "SAC-H",
           "price": "2.00",
           "compare_price": null,
-          "qty": -445,
+          "qty": -446,
           "option1_name": "Color",
           "option1": "Ochre",
           "option2_name": "",
@@ -298736,7 +298758,7 @@
           "sku": "SAC-I",
           "price": "2.00",
           "compare_price": null,
-          "qty": -324,
+          "qty": -325,
           "option1_name": "Color",
           "option1": "Orange",
           "option2_name": "",
@@ -299194,7 +299216,7 @@
           "sku": "ER1-3-2",
           "price": "9.00",
           "compare_price": null,
-          "qty": -44,
+          "qty": -45,
           "option1_name": "Finish",
           "option1": "Nickel",
           "option2_name": "Size",
@@ -299236,7 +299258,7 @@
           "sku": "ER1-12-2",
           "price": "25.00",
           "compare_price": null,
-          "qty": -257,
+          "qty": -259,
           "option1_name": "Finish",
           "option1": "Nickel",
           "option2_name": "Size",
@@ -301631,7 +301653,7 @@
           "sku": "SAF-ALL",
           "price": "10.00",
           "compare_price": null,
-          "qty": -2170,
+          "qty": -2171,
           "option1_name": "Finish",
           "option1": "All Finishes",
           "option2_name": "",
@@ -302823,7 +302845,7 @@
           "sku": "BULB-A15-W",
           "price": "12.00",
           "compare_price": null,
-          "qty": 1700,
+          "qty": 1680,
           "option1_name": "Brightness",
           "option1": "600 lumens",
           "option2_name": "",
@@ -302945,7 +302967,7 @@
           "sku": "BULB-G16-W",
           "price": "15.00",
           "compare_price": null,
-          "qty": 1487,
+          "qty": 1477,
           "option1_name": "Bulb Finish",
           "option1": "White",
           "option2_name": "Brightness",
@@ -303179,7 +303201,7 @@
           "sku": "BULB-G25-W",
           "price": "15.00",
           "compare_price": null,
-          "qty": 1132,
+          "qty": 1125,
           "option1_name": "Brightness",
           "option1": "550 lumens",
           "option2_name": "",
@@ -305772,7 +305794,7 @@
           "sku": "x-redo-pp",
           "price": "3.00",
           "compare_price": "3.00",
-          "qty": 999586,
+          "qty": 999585,
           "option1_name": "Price",
           "option1": "A6L8H",
           "option2_name": "",
@@ -307938,7 +307960,7 @@
           "sku": "x-redo",
           "price": "3.99",
           "compare_price": "3.99",
-          "qty": 999718,
+          "qty": 999717,
           "option1_name": "Price",
           "option1": "K8D7L",
           "option2_name": "",
@@ -307966,7 +307988,7 @@
           "sku": "x-redo",
           "price": "5.49",
           "compare_price": "5.49",
-          "qty": 999861,
+          "qty": 999860,
           "option1_name": "Price",
           "option1": "L6S5P",
           "option2_name": "",
@@ -307980,7 +308002,7 @@
           "sku": "x-redo",
           "price": "6.74",
           "compare_price": "6.74",
-          "qty": 999878,
+          "qty": 999877,
           "option1_name": "Price",
           "option1": "F8W4F",
           "option2_name": "",
@@ -308008,7 +308030,7 @@
           "sku": "x-redo",
           "price": "8.99",
           "compare_price": "8.99",
-          "qty": 999873,
+          "qty": 999872,
           "option1_name": "Price",
           "option1": "W6Q4O",
           "option2_name": "",
@@ -308036,7 +308058,7 @@
           "sku": "x-redo",
           "price": "11.74",
           "compare_price": "11.74",
-          "qty": 999858,
+          "qty": 999857,
           "option1_name": "Price",
           "option1": "T6C8C",
           "option2_name": "",
@@ -308050,7 +308072,7 @@
           "sku": "x-redo",
           "price": "13.24",
           "compare_price": "13.24",
-          "qty": 999900,
+          "qty": 999899,
           "option1_name": "Price",
           "option1": "X7U1Q",
           "option2_name": "",
@@ -308078,7 +308100,7 @@
           "sku": "x-redo",
           "price": "16.23",
           "compare_price": "16.23",
-          "qty": 999942,
+          "qty": 999941,
           "option1_name": "Price",
           "option1": "H2E2F",
           "option2_name": "",
@@ -308134,7 +308156,7 @@
           "sku": "x-redo",
           "price": "22.74",
           "compare_price": "22.74",
-          "qty": 999957,
+          "qty": 999956,
           "option1_name": "Price",
           "option1": "U5L2D",
           "option2_name": "",
