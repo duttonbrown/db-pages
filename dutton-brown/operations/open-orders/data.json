@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-16T20:09:08.676623-06:00",
-  "order_count": 105,
+  "updated_at": "2026-12-17T12:18:00.500879-06:00",
+  "order_count": 100,
   "zero_order_count": 0,
   "lighting": {
-    "total": 322,
-    "color": 318,
-    "non_color": 4
+    "total": 274,
+    "color": 269,
+    "non_color": 5
   },
   "hardware": {
-    "total": 275,
-    "color": 71,
-    "non_color": 204
+    "total": 283,
+    "color": 76,
+    "non_color": 207
   },
   "expedites": 1,
-  "open_value": 139925.96,
+  "open_value": 126332.95,
   "oldest_order_days": 85,
-  "avg_days_to_fulfill": 9.7
+  "avg_days_to_fulfill": 9.6
 }
