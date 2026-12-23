@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T12:00:58",
+  "generated_at": "2026-12-23T07:05:52",
   "counts": {
     "parts": 485,
     "supplies": 174,
-    "families": 288,
+    "families": 289,
     "glossary": 83,
     "locations": 43,
     "parts_with_location": 192,
@@ -593,6 +593,29 @@
     }
   ],
   "families": {
+    "43fffa52-4c5b-810c-b902-fca35b209181": {
+      "part_number": "KN2",
+      "page_id": "43fffa52-4c5b-810c-b902-fca35b209181",
+      "page_url": "https://app.notion.com/p/KN2-43fffa524c5b810cb902fca35b209181",
+      "description": "Knob, dimmer switch, fits over the SW5 gold cap, 8-32 set screw hole (SS1/8)",
+      "definition": "A decorative or functional grip used to adjust or turn on/off a switch.",
+      "materials": [],
+      "raw_or_prefinished": "Raw",
+      "in_house_processes": [
+        "Powder Coat"
+      ],
+      "vendor": [
+        "Dilys - Zhuowei Aluminum Processing Co., Ltd"
+      ],
+      "glossary": {
+        "id": "2ccffa52-4c5b-81a2-b10e-e36b67a2ef15",
+        "name": "Knob",
+        "abbr": "KN",
+        "definition": "A decorative or functional grip used to adjust or turn on/off a switch.",
+        "image": "glossary-images/glossary-Knob.jpg"
+      },
+      "products": []
+    },
     "42fffa52-4c5b-8158-85df-dc225ece530f": {
       "part_number": "SW5",
       "page_id": "42fffa52-4c5b-8158-85df-dc225ece530f",
