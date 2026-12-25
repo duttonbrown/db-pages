@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T12:00:53",
+  "generated_at": "2026-12-25T07:05:50",
   "counts": {
     "parts": 485,
     "supplies": 174,
-    "families": 289,
+    "families": 291,
     "glossary": 83,
     "locations": 43,
     "parts_with_location": 192,
@@ -593,6 +593,52 @@
     }
   ],
   "families": {
+    "440ffa52-4c5b-8172-a183-c7171e944528": {
+      "part_number": "BOP3.5L",
+      "page_id": "440ffa52-4c5b-8172-a183-c7171e944528",
+      "page_url": "https://app.notion.com/p/BOP3-5L-440ffa524c5b8172a183c7171e944528",
+      "description": "Puck body lid, 80.6 mm, for BOP3.5",
+      "definition": "A body cover that screws onto a body enclosure or attaches via screws. Typically removable to access internal wiring.",
+      "materials": [],
+      "raw_or_prefinished": "Raw",
+      "in_house_processes": [
+        "Powder Coat"
+      ],
+      "vendor": [
+        "Dilys - Zhuowei Aluminum Processing Co., Ltd"
+      ],
+      "glossary": {
+        "id": "2ccffa52-4c5b-81cd-82c6-f39288363df8",
+        "name": "Body Lid",
+        "abbr": "L (at end of body number)",
+        "definition": "A body cover that screws onto a body enclosure or attaches via screws. Typically removable to access internal wiring.",
+        "image": "glossary-images/glossary-Body_Lid.jpg"
+      },
+      "products": []
+    },
+    "440ffa52-4c5b-81f8-bfbf-fceccd48d768": {
+      "part_number": "BOP3.5",
+      "page_id": "440ffa52-4c5b-81f8-bfbf-fceccd48d768",
+      "page_url": "https://app.notion.com/p/BOP3-5-440ffa524c5b81f8bfbffceccd48d768",
+      "description": "Puck body, 88 mm, 5 arms (replaces RB2)",
+      "definition": "The main structural part of a light fixture that houses wires and wire connectors to connect sockets to the supply wires which run to the junction box. Serves as a foundation for attaching other parts. Typically consists of a body enclosure and lid.",
+      "materials": [],
+      "raw_or_prefinished": "Raw",
+      "in_house_processes": [
+        "Powder Coat"
+      ],
+      "vendor": [
+        "Dilys - Zhuowei Aluminum Processing Co., Ltd"
+      ],
+      "glossary": {
+        "id": "2ccffa52-4c5b-814b-95bd-e45fbf95cb47",
+        "name": "Body",
+        "abbr": "BO",
+        "definition": "The main structural part of a light fixture that houses wires and wire connectors to connect sockets to the supply wires which run to the junction box. Serves as a foundation for attaching other parts. Typically consists of a body enclosure and lid.",
+        "image": "glossary-images/glossary-Body.jpg"
+      },
+      "products": []
+    },
     "43fffa52-4c5b-810c-b902-fca35b209181": {
       "part_number": "KN2",
       "page_id": "43fffa52-4c5b-810c-b902-fca35b209181",
