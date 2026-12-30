@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T07:08:09",
+  "generated_at": "2026-12-30T12:00:57",
   "counts": {
     "parts": 487,
     "supplies": 174,
     "families": 291,
     "glossary": 83,
     "locations": 43,
-    "parts_with_location": 192,
+    "parts_with_location": 193,
     "parts_with_price": 434
   },
   "glossary": [
@@ -78124,9 +78124,18 @@
       "reorder_point": null,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81b2-85e9-d54b81794d59",
+          "code": "L7",
+          "group": "Lighting Assembly",
+          "description": "Drawers, south wall",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-814a-bfa8-fe8fa4e4c3f1",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-30T15:34:00.000Z"
     },
     {
       "part_number": "HS2BL",
@@ -79330,10 +79339,18 @@
           "description": "Lighting shelf 5",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8105-9237-fad237b2c197",
+          "code": "L9",
+          "group": "Lighting Assembly",
+          "description": "Wire rack in center of room",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81dd-be4e-f3f92dd24bfb",
-      "last_edited_at": "2026-12-21T13:00:00.000Z"
+      "last_edited_at": "2026-12-30T15:32:00.000Z"
     },
     {
       "part_number": "NI1",
@@ -83157,10 +83174,18 @@
           "description": "Lighting shelf 5",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8105-9237-fad237b2c197",
+          "code": "L9",
+          "group": "Lighting Assembly",
+          "description": "Wire rack in center of room",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-8154-bec4-e3730b20cd4f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-30T15:34:00.000Z"
     },
     {
       "part_number": "RE8_32",
@@ -85107,10 +85132,18 @@
           "description": "Lighting shelf 5",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8105-9237-fad237b2c197",
+          "code": "L9",
+          "group": "Lighting Assembly",
+          "description": "Wire rack in center of room",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-818a-b3f7-c98f6967877e",
-      "last_edited_at": "2026-12-21T13:00:00.000Z"
+      "last_edited_at": "2026-12-30T15:33:00.000Z"
     },
     {
       "part_number": "WC3",
