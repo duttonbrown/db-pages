@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T12:02:36",
+  "generated_at": "2027-01-01T07:07:44",
   "counts": {
     "parts": 487,
     "supplies": 174,
     "families": 291,
     "glossary": 83,
     "locations": 43,
-    "parts_with_location": 292,
+    "parts_with_location": 385,
     "parts_with_price": 434
   },
   "glossary": [
@@ -18681,7 +18681,7 @@
       "raw_or_prefinished": null,
       "in_house_processes": [],
       "vendor": [
-        "Weico Industries"
+        "Wei Ho E Industry Co., LTD"
       ],
       "glossary": {
         "id": "2ccffa52-4c5b-81cd-88e3-d4f12ebc7eee",
@@ -19249,7 +19249,7 @@
       "raw_or_prefinished": null,
       "in_house_processes": [],
       "vendor": [
-        "Weico Industries"
+        "Wei Ho E Industry Co., LTD"
       ],
       "glossary": {
         "id": "2ccffa52-4c5b-81cd-88e3-d4f12ebc7eee",
@@ -20181,7 +20181,7 @@
       "raw_or_prefinished": null,
       "in_house_processes": [],
       "vendor": [
-        "Weico Industries"
+        "Wei Ho E Industry Co., LTD"
       ],
       "glossary": {
         "id": "2ccffa52-4c5b-81cd-88e3-d4f12ebc7eee",
@@ -74265,9 +74265,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81ee-b03f-e445e296edd1",
+          "code": "P1",
+          "group": "Powder Coating",
+          "description": "Sorting table and racks, west wall",
+          "color": "#6B5BA8",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-811e-8a8b-d6d694267ebe",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T19:23:00.000Z"
     },
     {
       "part_number": "BO3BL",
@@ -74287,9 +74296,18 @@
       "in_house_processes": [
         "Black Batch"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81e9-83f9-c301b56e15fa",
+          "code": "L4",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 4",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81b9-b283-d86de688fb19",
-      "last_edited_at": "2026-12-29T18:56:00.000Z"
+      "last_edited_at": "2026-12-31T19:24:00.000Z"
     },
     {
       "part_number": "BO3BR",
@@ -74325,10 +74343,18 @@
           "description": "Orange shelves/floor in west area",
           "color": "#8A7A30",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-81e9-83f9-c301b56e15fa",
+          "code": "L4",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 4",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81b9-b283-d86de688fb19",
-      "last_edited_at": "2026-12-29T18:56:00.000Z"
+      "last_edited_at": "2026-12-31T19:24:00.000Z"
     },
     {
       "part_number": "BO3NI",
@@ -74362,10 +74388,18 @@
           "description": "Orange shelves/floor in west area",
           "color": "#8A7A30",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-81e9-83f9-c301b56e15fa",
+          "code": "L4",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 4",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81b9-b283-d86de688fb19",
-      "last_edited_at": "2026-12-29T18:56:00.000Z"
+      "last_edited_at": "2026-12-31T19:24:00.000Z"
     },
     {
       "part_number": "BO3RB",
@@ -74393,10 +74427,18 @@
           "description": "Orange shelves/floor in west area",
           "color": "#8A7A30",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-81ee-b03f-e445e296edd1",
+          "code": "P1",
+          "group": "Powder Coating",
+          "description": "Sorting table and racks, west wall",
+          "color": "#6B5BA8",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81b9-b283-d86de688fb19",
-      "last_edited_at": "2026-12-29T18:56:00.000Z"
+      "last_edited_at": "2026-12-31T19:24:00.000Z"
     },
     {
       "part_number": "BOP3",
@@ -74416,9 +74458,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81ee-b03f-e445e296edd1",
+          "code": "P1",
+          "group": "Powder Coating",
+          "description": "Sorting table and racks, west wall",
+          "color": "#6B5BA8",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2daffa52-4c5b-809f-a1c0-ecb8181d4dc6",
-      "last_edited_at": "2026-12-29T18:56:00.000Z"
+      "last_edited_at": "2026-12-31T20:55:00.000Z"
     },
     {
       "part_number": "BOP3L",
@@ -74438,9 +74489,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81ee-b03f-e445e296edd1",
+          "code": "P1",
+          "group": "Powder Coating",
+          "description": "Sorting table and racks, west wall",
+          "color": "#6B5BA8",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2daffa52-4c5b-80b2-ad6f-e3841d67f3cc",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T20:55:00.000Z"
     },
     {
       "part_number": "BOS18-M2",
@@ -74460,9 +74520,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-816b-8afe-c99a0a021534",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T19:25:00.000Z"
     },
     {
       "part_number": "BOS18-M3",
@@ -74483,9 +74552,18 @@
         "Powder Coat",
         "Machine"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81ee-b03f-e445e296edd1",
+          "code": "P1",
+          "group": "Powder Coating",
+          "description": "Sorting table and racks, west wall",
+          "color": "#6B5BA8",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81a7-9189-df369794af28",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:53:00.000Z"
     },
     {
       "part_number": "BOS18-M5",
@@ -74505,9 +74583,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81a0-ba49-e606b5e10f9b",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:53:00.000Z"
     },
     {
       "part_number": "BOS18L",
@@ -74527,9 +74614,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8109-803b-d79bc2434005",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T20:54:00.000Z"
     },
     {
       "part_number": "BOS30-M6",
@@ -74549,9 +74645,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-817a-8842-c7593cda43f6",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T19:26:00.000Z"
     },
     {
       "part_number": "BOS30-M8",
@@ -74571,9 +74676,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-814e-aba0-c758501d6681",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:54:00.000Z"
     },
     {
       "part_number": "BOS30L",
@@ -74593,9 +74707,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81e2-a5b9-ca979e6adc8c",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T20:54:00.000Z"
     },
     {
       "part_number": "BR1",
@@ -74675,9 +74798,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81ee-b03f-e445e296edd1",
+          "code": "P1",
+          "group": "Powder Coating",
+          "description": "Sorting table and racks, west wall",
+          "color": "#6B5BA8",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-814b-a4b4-f1a94d80e2e2",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T19:32:00.000Z"
     },
     {
       "part_number": "BU1L",
@@ -74697,9 +74829,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81ee-b03f-e445e296edd1",
+          "code": "P1",
+          "group": "Powder Coating",
+          "description": "Sorting table and racks, west wall",
+          "color": "#6B5BA8",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-814e-962e-e18085e9f8ef",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T19:32:00.000Z"
     },
     {
       "part_number": "BU4",
@@ -76977,7 +77118,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-817e-b02b-f1baba22a511",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T19:10:00.000Z"
     },
     {
       "part_number": "DO10AL",
@@ -77008,7 +77149,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-81f5-ac1b-d7f81fdbcadf",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T19:11:00.000Z"
     },
     {
       "part_number": "DO12-M1",
@@ -77039,7 +77180,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8151-98e4-de89c365ca4b",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:11:00.000Z"
     },
     {
       "part_number": "DO12AL",
@@ -77070,7 +77211,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8174-a244-cf35ea99feb7",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T19:11:00.000Z"
     },
     {
       "part_number": "DO6-M1",
@@ -77132,7 +77273,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8127-9986-d4584ba0eae8",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:09:00.000Z"
     },
     {
       "part_number": "DO8-M1",
@@ -77163,7 +77304,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8152-8856-eb4d69695702",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:09:00.000Z"
     },
     {
       "part_number": "DO8AL",
@@ -77194,7 +77335,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8107-a4fa-e9c2995060b2",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:10:00.000Z"
     },
     {
       "part_number": "DT1",
@@ -77222,10 +77363,18 @@
           "description": "Racks, tables, shelves",
           "color": "#0E7490",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8118-8970-e99b465d01c6",
+          "code": "R1",
+          "group": "Raw Parts",
+          "description": "Racks in east area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "391ffa52-4c5b-80a5-8039-cbb83ea0edee",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T19:12:00.000Z"
     },
     {
       "part_number": "FC1BL",
@@ -77261,10 +77410,18 @@
           "description": "Hardware racks (2), east wall",
           "color": "#1A56C7",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
         }
       ],
       "family_id": "2ceffa52-4c5b-8135-94e5-fb29f6170ce3",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:14:00.000Z"
     },
     {
       "part_number": "FC1BR",
@@ -77298,10 +77455,18 @@
           "description": "Hardware racks (2), east wall",
           "color": "#1A56C7",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
         }
       ],
       "family_id": "2ceffa52-4c5b-8135-94e5-fb29f6170ce3",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:15:00.000Z"
     },
     {
       "part_number": "FC1NI",
@@ -77335,10 +77500,18 @@
           "description": "Hardware racks (2), east wall",
           "color": "#1A56C7",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
         }
       ],
       "family_id": "2ceffa52-4c5b-8135-94e5-fb29f6170ce3",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:16:00.000Z"
     },
     {
       "part_number": "FC1RB",
@@ -77358,9 +77531,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8118-8970-e99b465d01c6",
+          "code": "R1",
+          "group": "Raw Parts",
+          "description": "Racks in east area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8135-94e5-fb29f6170ce3",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T19:17:00.000Z"
     },
     {
       "part_number": "FC2BL",
@@ -77396,10 +77578,18 @@
           "description": "Hardware racks (2), east wall",
           "color": "#1A56C7",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8110-9e1c-da8f4123e6bb",
+          "code": "L3",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-8135-a833-e614209eef24",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:18:00.000Z"
     },
     {
       "part_number": "FC2BR",
@@ -77433,10 +77623,18 @@
           "description": "Hardware racks (2), east wall",
           "color": "#1A56C7",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8110-9e1c-da8f4123e6bb",
+          "code": "L3",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-8135-a833-e614209eef24",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:18:00.000Z"
     },
     {
       "part_number": "FC2NI",
@@ -77470,10 +77668,18 @@
           "description": "Hardware racks (2), east wall",
           "color": "#1A56C7",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8110-9e1c-da8f4123e6bb",
+          "code": "L3",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-8135-a833-e614209eef24",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:19:00.000Z"
     },
     {
       "part_number": "FC2RB",
@@ -77493,9 +77699,18 @@
       "in_house_processes": [
         "Black Batch"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8118-8970-e99b465d01c6",
+          "code": "R1",
+          "group": "Raw Parts",
+          "description": "Racks in east area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8135-a833-e614209eef24",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:32:00.000Z"
     },
     {
       "part_number": "FC2SS",
@@ -77618,10 +77833,18 @@
           "description": "Hardware racks (2), east wall",
           "color": "#1A56C7",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
         }
       ],
       "family_id": "2ceffa52-4c5b-8115-8444-ed71c3cd0eab",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T19:33:00.000Z"
     },
     {
       "part_number": "FP1BR",
@@ -77655,10 +77878,18 @@
           "description": "Hardware racks (2), east wall",
           "color": "#1A56C7",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
         }
       ],
       "family_id": "2ceffa52-4c5b-8115-8444-ed71c3cd0eab",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T19:33:00.000Z"
     },
     {
       "part_number": "FP1NI",
@@ -77676,9 +77907,18 @@
       "reorder_point": 310,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8115-8444-ed71c3cd0eab",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T19:34:00.000Z"
     },
     {
       "part_number": "FP1RB",
@@ -77699,9 +77939,18 @@
         "Powder Coat",
         "Black Batch"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8118-8970-e99b465d01c6",
+          "code": "R1",
+          "group": "Raw Parts",
+          "description": "Racks in east area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8115-8444-ed71c3cd0eab",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T19:34:00.000Z"
     },
     {
       "part_number": "FP1SBL",
@@ -77813,10 +78062,18 @@
           "description": "Lighting shelf 2, end cap",
           "color": "#B85C00",
           "floor_plan": null
+        },
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
         }
       ],
       "family_id": "2ceffa52-4c5b-8150-9cf9-c671652c5346",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T18:40:00.000Z"
     },
     {
       "part_number": "FP2BR",
@@ -77842,10 +78099,18 @@
           "description": "Lighting shelf 2, end cap",
           "color": "#B85C00",
           "floor_plan": null
+        },
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
         }
       ],
       "family_id": "2ceffa52-4c5b-8150-9cf9-c671652c5346",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T18:40:00.000Z"
     },
     {
       "part_number": "FP2NI",
@@ -77871,10 +78136,18 @@
           "description": "Lighting shelf 2, end cap",
           "color": "#B85C00",
           "floor_plan": null
+        },
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
         }
       ],
       "family_id": "2ceffa52-4c5b-8150-9cf9-c671652c5346",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T18:41:00.000Z"
     },
     {
       "part_number": "FP2RB",
@@ -77928,10 +78201,18 @@
           "description": "Hardware racks (2), east wall",
           "color": "#1A56C7",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
         }
       ],
       "family_id": "2ceffa52-4c5b-81c6-b8b1-f1d431628bde",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T18:42:00.000Z"
     },
     {
       "part_number": "FPS1BR",
@@ -77965,10 +78246,18 @@
           "description": "Hardware racks (2), east wall",
           "color": "#1A56C7",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
         }
       ],
       "family_id": "2ceffa52-4c5b-81c6-b8b1-f1d431628bde",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T18:42:00.000Z"
     },
     {
       "part_number": "FPS1NI",
@@ -78002,10 +78291,18 @@
           "description": "Hardware racks (2), east wall",
           "color": "#1A56C7",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
         }
       ],
       "family_id": "2ceffa52-4c5b-81c6-b8b1-f1d431628bde",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T18:43:00.000Z"
     },
     {
       "part_number": "FPS1RB",
@@ -78045,9 +78342,26 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8118-8970-e99b465d01c6",
+          "code": "R1",
+          "group": "Raw Parts",
+          "description": "Racks in east area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8113-9a6d-daf9d45c6642",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T19:09:00.000Z"
     },
     {
       "part_number": "G10W",
@@ -78213,10 +78527,18 @@
           "description": "Lighting shelf 3, end cap",
           "color": "#B85C00",
           "floor_plan": null
+        },
+        {
+          "id": "2b8ffa52-4c5b-81ce-90df-effc68169210",
+          "code": "L5",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 5",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-815e-8ce3-cc0f2712f137",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T18:56:00.000Z"
     },
     {
       "part_number": "GC10BL",
@@ -78327,10 +78649,26 @@
           "description": "Lighting shelf 3",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8145-9061-ec31d01b1b85",
+          "code": "L6",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 6",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-817e-a31c-de201840e64f",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T20:25:00.000Z"
     },
     {
       "part_number": "GC10RB",
@@ -78348,9 +78686,18 @@
       "reorder_point": 170,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-817e-a31c-de201840e64f",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:25:00.000Z"
     },
     {
       "part_number": "GC6BL",
@@ -78797,10 +79144,18 @@
           "description": "Lighting shelf 3, end cap",
           "color": "#B85C00",
           "floor_plan": null
+        },
+        {
+          "id": "2b8ffa52-4c5b-81ce-90df-effc68169210",
+          "code": "L5",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 5",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2daffa52-4c5b-80ec-b918-e074c021394a",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T18:57:00.000Z"
     },
     {
       "part_number": "HI1",
@@ -78826,10 +79181,18 @@
           "description": "Lighting shelf 3, end cap",
           "color": "#B85C00",
           "floor_plan": null
+        },
+        {
+          "id": "2b8ffa52-4c5b-81ce-90df-effc68169210",
+          "code": "L5",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 5",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81d3-80d1-d3a3ff304736",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T18:57:00.000Z"
     },
     {
       "part_number": "HK3_32",
@@ -78904,10 +79267,18 @@
           "description": "Lighting shelf 4",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-81b2-85e9-d54b81794d59",
+          "code": "L7",
+          "group": "Lighting Assembly",
+          "description": "Drawers, south wall",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81e7-b5ce-eeb692bdc42e",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T20:26:00.000Z"
     },
     {
       "part_number": "HO1NI",
@@ -78925,9 +79296,18 @@
       "reorder_point": 1461,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81b2-85e9-d54b81794d59",
+          "code": "L7",
+          "group": "Lighting Assembly",
+          "description": "Drawers, south wall",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81e7-b5ce-eeb692bdc42e",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T20:26:00.000Z"
     },
     {
       "part_number": "HO2BL",
@@ -78953,10 +79333,18 @@
           "description": "Lighting shelf 4",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-81b2-85e9-d54b81794d59",
+          "code": "L7",
+          "group": "Lighting Assembly",
+          "description": "Drawers, south wall",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81a7-a7db-d577a4e43eb2",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T20:27:00.000Z"
     },
     {
       "part_number": "HO2NI",
@@ -78974,9 +79362,18 @@
       "reorder_point": 476,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81b2-85e9-d54b81794d59",
+          "code": "L7",
+          "group": "Lighting Assembly",
+          "description": "Drawers, south wall",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81a7-a7db-d577a4e43eb2",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T20:28:00.000Z"
     },
     {
       "part_number": "HO3BL",
@@ -78994,9 +79391,18 @@
       "reorder_point": 17,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81b2-85e9-d54b81794d59",
+          "code": "L7",
+          "group": "Lighting Assembly",
+          "description": "Drawers, south wall",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-814a-bfa8-fe8fa4e4c3f1",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T20:28:00.000Z"
     },
     {
       "part_number": "HO3ST",
@@ -79025,7 +79431,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-814a-bfa8-fe8fa4e4c3f1",
-      "last_edited_at": "2026-12-31T13:46:00.000Z"
+      "last_edited_at": "2026-12-31T20:31:00.000Z"
     },
     {
       "part_number": "HS2BL",
@@ -79169,9 +79575,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8118-8970-e99b465d01c6",
+          "code": "R1",
+          "group": "Raw Parts",
+          "description": "Racks in east area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81f3-8cbf-ccae133a67a2",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T20:33:00.000Z"
     },
     {
       "part_number": "L-A",
@@ -79301,9 +79716,18 @@
         "Powder Coat",
         "Black Batch"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81b5-a3e6-e7d36039ee92",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T20:32:00.000Z"
     },
     {
       "part_number": "LC1BL",
@@ -79340,10 +79764,18 @@
           "description": "Orange shelves/floor in west area",
           "color": "#8A7A30",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-81ce-90df-effc68169210",
+          "code": "L5",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 5",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81b5-a3e6-e7d36039ee92",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T20:32:00.000Z"
     },
     {
       "part_number": "LC1BR",
@@ -79369,10 +79801,18 @@
           "description": "Lighting shelf 3",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-81ce-90df-effc68169210",
+          "code": "L5",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 5",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81b5-a3e6-e7d36039ee92",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T20:32:00.000Z"
     },
     {
       "part_number": "LC1NI",
@@ -79398,10 +79838,18 @@
           "description": "Lighting shelf 3",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-81ce-90df-effc68169210",
+          "code": "L5",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 5",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81b5-a3e6-e7d36039ee92",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T20:32:00.000Z"
     },
     {
       "part_number": "LC2AL",
@@ -79546,9 +79994,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8167-a071-e3f05f30d203",
-      "last_edited_at": "2026-12-04T07:32:00.000Z"
+      "last_edited_at": "2026-12-31T19:00:00.000Z"
     },
     {
       "part_number": "LC4BL",
@@ -80006,9 +80463,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8118-8970-e99b465d01c6",
+          "code": "R1",
+          "group": "Raw Parts",
+          "description": "Racks in east area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81a3-a44e-c777f08191d9",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T18:58:00.000Z"
     },
     {
       "part_number": "MO2",
@@ -80999,9 +81465,18 @@
       "in_house_processes": [
         "Black Batch"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8191-93e3-f130c370154c",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-31T18:15:00.000Z"
     },
     {
       "part_number": "NO1BR",
@@ -81019,9 +81494,18 @@
       "reorder_point": 224,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8191-93e3-f130c370154c",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-31T18:15:00.000Z"
     },
     {
       "part_number": "NO1NI",
@@ -81039,9 +81523,18 @@
       "reorder_point": 267,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8191-93e3-f130c370154c",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-31T18:15:00.000Z"
     },
     {
       "part_number": "NO1RB",
@@ -81519,9 +82012,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81fd-9d47-d8d0544e638b",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:40:00.000Z"
     },
     {
       "part_number": "PA12-M1",
@@ -81541,9 +82043,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8105-bc36-c11515f2a516",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T20:57:00.000Z"
     },
     {
       "part_number": "PA12-M2",
@@ -81563,9 +82074,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81ac-8927-dd52148b71b6",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:40:00.000Z"
     },
     {
       "part_number": "PA12-M3",
@@ -81585,9 +82105,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8151-9d33-d1892def5c00",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-31T19:41:00.000Z"
     },
     {
       "part_number": "PA18-M1",
@@ -81607,9 +82136,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81ca-b026-e1bf40968103",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T20:57:00.000Z"
     },
     {
       "part_number": "PA18-M2",
@@ -81629,9 +82167,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81b8-bea2-fe56595b5993",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:43:00.000Z"
     },
     {
       "part_number": "PA18-M3",
@@ -81651,9 +82198,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81c8-a085-e3ff5bb087a8",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-31T19:43:00.000Z"
     },
     {
       "part_number": "PA2-M1",
@@ -81673,9 +82229,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-812e-bf1e-c7c0a5386f04",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:39:00.000Z"
     },
     {
       "part_number": "PA24-M1",
@@ -81695,9 +82260,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81c4-8d40-fffafa2bd060",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:44:00.000Z"
     },
     {
       "part_number": "PA24-M2",
@@ -81717,9 +82291,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8149-8b74-c8c65908b5bb",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:45:00.000Z"
     },
     {
       "part_number": "PA30-M1",
@@ -81739,9 +82322,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81ab-bdd3-efcbdb41699e",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:45:00.000Z"
     },
     {
       "part_number": "PA36-M1",
@@ -81761,9 +82353,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81df-99eb-d6a910620fb4",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T20:55:00.000Z"
     },
     {
       "part_number": "PA42-M2",
@@ -81783,9 +82384,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-810a-8749-fe7f1b4b6b06",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T20:56:00.000Z"
     },
     {
       "part_number": "PA6-M1",
@@ -81805,9 +82415,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-810b-8503-f4f5bf9ee8d5",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:39:00.000Z"
     },
     {
       "part_number": "PA6-M2",
@@ -81827,9 +82446,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8116-9053-d9345dff6fb7",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-31T19:39:00.000Z"
     },
     {
       "part_number": "PA6-M3",
@@ -81849,9 +82477,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81c6-88d3-c8931a6a2c0e",
+          "code": "R2",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in center area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-819a-a949-f8047c5edbfd",
-      "last_edited_at": "2026-12-29T18:59:00.000Z"
+      "last_edited_at": "2026-12-31T19:39:00.000Z"
     },
     {
       "part_number": "PAT12",
@@ -81871,9 +82508,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-819c-83bf-fbb58d07ef14",
-      "last_edited_at": "2026-12-24T13:02:00.000Z"
+      "last_edited_at": "2026-12-31T19:34:00.000Z"
     },
     {
       "part_number": "PAT12-M1",
@@ -81916,9 +82562,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-814e-bd4f-c8cd0971b2d8",
-      "last_edited_at": "2026-12-24T13:02:00.000Z"
+      "last_edited_at": "2026-12-31T19:35:00.000Z"
     },
     {
       "part_number": "PAT18-M1",
@@ -81961,9 +82616,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81ee-b03f-e445e296edd1",
+          "code": "P1",
+          "group": "Powder Coating",
+          "description": "Sorting table and racks, west wall",
+          "color": "#6B5BA8",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8129-aad2-c6df8864f3b1",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:57:00.000Z"
     },
     {
       "part_number": "PC8LBR",
@@ -81981,9 +82645,18 @@
       "reorder_point": 6,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-812a-8143-c3d1c72afa29",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-31T19:38:00.000Z"
     },
     {
       "part_number": "PC8LNI",
@@ -82009,10 +82682,18 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-812a-8143-c3d1c72afa29",
-      "last_edited_at": "2026-12-04T07:34:00.000Z"
+      "last_edited_at": "2026-12-31T19:38:00.000Z"
     },
     {
       "part_number": "PC8LRB",
@@ -82033,9 +82714,18 @@
         "Powder Coat",
         "Black Batch"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-812a-8143-c3d1c72afa29",
-      "last_edited_at": "2026-12-04T07:34:00.000Z"
+      "last_edited_at": "2026-12-31T20:58:00.000Z"
     },
     {
       "part_number": "PC8RBR",
@@ -82053,9 +82743,18 @@
       "reorder_point": 1,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8118-bcd3-f30bf14a4161",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-31T20:59:00.000Z"
     },
     {
       "part_number": "PC8RNI",
@@ -82081,10 +82780,18 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-8118-bcd3-f30bf14a4161",
-      "last_edited_at": "2026-12-04T07:34:00.000Z"
+      "last_edited_at": "2026-12-31T19:38:00.000Z"
     },
     {
       "part_number": "PC8RRB",
@@ -82105,9 +82812,18 @@
         "Powder Coat",
         "Black Batch"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8118-bcd3-f30bf14a4161",
-      "last_edited_at": "2026-12-04T07:34:00.000Z"
+      "last_edited_at": "2026-12-31T19:35:00.000Z"
     },
     {
       "part_number": "PF12BL",
@@ -82135,10 +82851,18 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-8120-ba8c-d21463bb4297",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:48:00.000Z"
     },
     {
       "part_number": "PF12BR",
@@ -82164,10 +82888,18 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-8120-ba8c-d21463bb4297",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:49:00.000Z"
     },
     {
       "part_number": "PF12NI",
@@ -82193,10 +82925,18 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-8120-ba8c-d21463bb4297",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:49:00.000Z"
     },
     {
       "part_number": "PF12RB",
@@ -82216,9 +82956,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8120-ba8c-d21463bb4297",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:50:00.000Z"
     },
     {
       "part_number": "PF18BL",
@@ -82250,7 +82999,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-81a2-9be7-d85c78b9f434",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-31T19:58:00.000Z"
     },
     {
       "part_number": "PF18BR",
@@ -82279,7 +83028,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-81a2-9be7-d85c78b9f434",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:58:00.000Z"
     },
     {
       "part_number": "PF18NI",
@@ -82308,7 +83057,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-81a2-9be7-d85c78b9f434",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:58:00.000Z"
     },
     {
       "part_number": "PF18RB",
@@ -82329,9 +83078,18 @@
         "Powder Coat",
         "Black Batch"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81a2-9be7-d85c78b9f434",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:59:00.000Z"
     },
     {
       "part_number": "PF24BL",
@@ -82363,7 +83121,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8126-8a90-c13107c1738f",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-31T19:59:00.000Z"
     },
     {
       "part_number": "PF24BR",
@@ -82392,7 +83150,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8126-8a90-c13107c1738f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:00:00.000Z"
     },
     {
       "part_number": "PF24NI",
@@ -82421,7 +83179,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8126-8a90-c13107c1738f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:01:00.000Z"
     },
     {
       "part_number": "PF24RB",
@@ -82442,9 +83200,18 @@
         "Powder Coat",
         "Black Batch"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8126-8a90-c13107c1738f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:01:00.000Z"
     },
     {
       "part_number": "PF2BL",
@@ -82472,10 +83239,18 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-812c-901d-d801ad7dce2a",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:36:00.000Z"
     },
     {
       "part_number": "PF2BR",
@@ -82501,10 +83276,18 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-812c-901d-d801ad7dce2a",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:35:00.000Z"
     },
     {
       "part_number": "PF2NI",
@@ -82530,10 +83313,18 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-812c-901d-d801ad7dce2a",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:37:00.000Z"
     },
     {
       "part_number": "PF2RB",
@@ -82553,9 +83344,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-812c-901d-d801ad7dce2a",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:36:00.000Z"
     },
     {
       "part_number": "PF3BL",
@@ -82583,10 +83383,26 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81f1-9a3c-f2f03345427f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:37:00.000Z"
     },
     {
       "part_number": "PF3BR",
@@ -82612,10 +83428,26 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81f1-9a3c-f2f03345427f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:38:00.000Z"
     },
     {
       "part_number": "PF3NI",
@@ -82641,10 +83473,26 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81f1-9a3c-f2f03345427f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:39:00.000Z"
     },
     {
       "part_number": "PF3RB",
@@ -82664,9 +83512,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81f1-9a3c-f2f03345427f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:42:00.000Z"
     },
     {
       "part_number": "PF4BL",
@@ -82694,10 +83551,26 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81b3-9a6d-e45678040b38",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:44:00.000Z"
     },
     {
       "part_number": "PF4BR",
@@ -82723,10 +83596,18 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81b3-9a6d-e45678040b38",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:45:00.000Z"
     },
     {
       "part_number": "PF4NI",
@@ -82752,10 +83633,18 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81b3-9a6d-e45678040b38",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:45:00.000Z"
     },
     {
       "part_number": "PF4RB",
@@ -82775,9 +83664,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81b3-9a6d-e45678040b38",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:44:00.000Z"
     },
     {
       "part_number": "PF6BL",
@@ -82805,10 +83703,18 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81bc-88c0-d71136fd01df",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:46:00.000Z"
     },
     {
       "part_number": "PF6BR",
@@ -82834,10 +83740,18 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81bc-88c0-d71136fd01df",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:46:00.000Z"
     },
     {
       "part_number": "PF6NI",
@@ -82863,10 +83777,18 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81bc-88c0-d71136fd01df",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:46:00.000Z"
     },
     {
       "part_number": "PF6RB",
@@ -82886,9 +83808,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81bc-88c0-d71136fd01df",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T19:48:00.000Z"
     },
     {
       "part_number": "PFB2BL",
@@ -82925,10 +83856,26 @@
           "description": "Orange shelves/floor in west area",
           "color": "#8A7A30",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-814f-8ddc-f8b3d83410ca",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:02:00.000Z"
     },
     {
       "part_number": "PFB2BR",
@@ -82954,10 +83901,26 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-814f-8ddc-f8b3d83410ca",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:03:00.000Z"
     },
     {
       "part_number": "PFB2NI",
@@ -82983,10 +83946,26 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8117-adaa-f131151525e4",
+          "code": "L2",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 2",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-814f-8ddc-f8b3d83410ca",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:04:00.000Z"
     },
     {
       "part_number": "PFB2RB",
@@ -83007,9 +83986,18 @@
         "Powder Coat",
         "Black Batch"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-814f-8ddc-f8b3d83410ca",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:04:00.000Z"
     },
     {
       "part_number": "PLG1BL",
@@ -83027,9 +84015,18 @@
       "reorder_point": null,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8110-8ecb-d09f285b9524",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-31T20:34:00.000Z"
     },
     {
       "part_number": "PLG1WH",
@@ -83058,7 +84055,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8110-8ecb-d09f285b9524",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-31T20:34:00.000Z"
     },
     {
       "part_number": "PM1.5BL",
@@ -83089,7 +84086,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-81c7-b10d-d810c6f86cab",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:05:00.000Z"
     },
     {
       "part_number": "PM1.5BR",
@@ -83118,7 +84115,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-81c7-b10d-d810c6f86cab",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:05:00.000Z"
     },
     {
       "part_number": "PM1.5NI",
@@ -83147,7 +84144,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-81c7-b10d-d810c6f86cab",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:05:00.000Z"
     },
     {
       "part_number": "PM1.5RB",
@@ -83167,9 +84164,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81c7-b10d-d810c6f86cab",
-      "last_edited_at": "2026-12-04T07:34:00.000Z"
+      "last_edited_at": "2026-12-31T20:06:00.000Z"
     },
     {
       "part_number": "PM10RB",
@@ -83189,9 +84195,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81ab-a9ae-f927187a3b5f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:14:00.000Z"
     },
     {
       "part_number": "PM2BL",
@@ -83220,7 +84235,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8053-a2c6-cc4345478642",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:06:00.000Z"
     },
     {
       "part_number": "PM2BR",
@@ -83249,7 +84264,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8053-a2c6-cc4345478642",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:06:00.000Z"
     },
     {
       "part_number": "PM2NI",
@@ -83278,7 +84293,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8053-a2c6-cc4345478642",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:07:00.000Z"
     },
     {
       "part_number": "PM2RB",
@@ -83329,7 +84344,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8121-ae19-f1fff5cbb09f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:08:00.000Z"
     },
     {
       "part_number": "PM3BR",
@@ -83358,7 +84373,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8121-ae19-f1fff5cbb09f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:08:00.000Z"
     },
     {
       "part_number": "PM3NI",
@@ -83376,9 +84391,18 @@
       "reorder_point": 114,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81a4-9613-f8c16a568f47",
+          "code": "L1",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 1",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8121-ae19-f1fff5cbb09f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:08:00.000Z"
     },
     {
       "part_number": "PM3RB",
@@ -83406,10 +84430,18 @@
           "description": "Lighting shelf 1",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-8121-ae19-f1fff5cbb09f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:09:00.000Z"
     },
     {
       "part_number": "PM5BL",
@@ -83440,7 +84472,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-811c-89e2-f4b40c85d4b4",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:09:00.000Z"
     },
     {
       "part_number": "PM5BR",
@@ -83469,7 +84501,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-811c-89e2-f4b40c85d4b4",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:09:00.000Z"
     },
     {
       "part_number": "PM5NI",
@@ -83498,7 +84530,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-811c-89e2-f4b40c85d4b4",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:10:00.000Z"
     },
     {
       "part_number": "PM5RB",
@@ -83518,9 +84550,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-811c-89e2-f4b40c85d4b4",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:10:00.000Z"
     },
     {
       "part_number": "PM6BL",
@@ -83551,7 +84592,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8193-8b15-cf094d7719bb",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:10:00.000Z"
     },
     {
       "part_number": "PM6BR",
@@ -83580,7 +84621,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8193-8b15-cf094d7719bb",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:11:00.000Z"
     },
     {
       "part_number": "PM6NI",
@@ -83609,7 +84650,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-8193-8b15-cf094d7719bb",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:11:00.000Z"
     },
     {
       "part_number": "PM6RB",
@@ -83629,9 +84670,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8193-8b15-cf094d7719bb",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:11:00.000Z"
     },
     {
       "part_number": "PM7RB",
@@ -83651,9 +84701,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8151-bef0-feebf2df301f",
+          "code": "R3",
+          "group": "Raw Parts",
+          "description": "Orange shelves/floor in west area",
+          "color": "#8A7A30",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8148-acfe-f6c3cf0c4698",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:12:00.000Z"
     },
     {
       "part_number": "PM9BL",
@@ -83684,7 +84743,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-818c-ba9c-e1eccbea31e5",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:12:00.000Z"
     },
     {
       "part_number": "PM9BR",
@@ -83713,7 +84772,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-818c-ba9c-e1eccbea31e5",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:13:00.000Z"
     },
     {
       "part_number": "PM9NI",
@@ -83742,7 +84801,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-818c-ba9c-e1eccbea31e5",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:13:00.000Z"
     },
     {
       "part_number": "PMB1.5BL",
@@ -83760,9 +84819,26 @@
       "reorder_point": 58,
       "raw_input": "PMB1.5RB",
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8138-949d-c03aa2a20b77",
+          "code": "S1",
+          "group": "Storage",
+          "description": "IT storage, north wall",
+          "color": "#92400E",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81bc-a216-d9c4e7cba288",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:17:00.000Z"
     },
     {
       "part_number": "PMB1.5BR",
@@ -83780,9 +84856,26 @@
       "reorder_point": 126,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8138-949d-c03aa2a20b77",
+          "code": "S1",
+          "group": "Storage",
+          "description": "IT storage, north wall",
+          "color": "#92400E",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81bc-a216-d9c4e7cba288",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:18:00.000Z"
     },
     {
       "part_number": "PMB1.5NI",
@@ -83800,9 +84893,26 @@
       "reorder_point": 161,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8138-949d-c03aa2a20b77",
+          "code": "S1",
+          "group": "Storage",
+          "description": "IT storage, north wall",
+          "color": "#92400E",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81bc-a216-d9c4e7cba288",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:18:00.000Z"
     },
     {
       "part_number": "PMB1.5RB",
@@ -83840,9 +84950,18 @@
       "reorder_point": 1,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2e5ffa52-4c5b-8013-bb92-d80cdc8ecd47",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-31T20:20:00.000Z"
     },
     {
       "part_number": "PMB5BR",
@@ -83862,9 +84981,18 @@
       "in_house_processes": [
         "Polish & Lacquer"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2e5ffa52-4c5b-8013-bb92-d80cdc8ecd47",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-31T20:20:00.000Z"
     },
     {
       "part_number": "PMB5NI",
@@ -83882,9 +85010,18 @@
       "reorder_point": 1,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2e5ffa52-4c5b-8013-bb92-d80cdc8ecd47",
-      "last_edited_at": "2026-12-04T07:31:00.000Z"
+      "last_edited_at": "2026-12-31T20:21:00.000Z"
     },
     {
       "part_number": "PMB5RB",
@@ -83904,9 +85041,18 @@
       "in_house_processes": [
         "Polish & Lacquer"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2e5ffa52-4c5b-8013-bb92-d80cdc8ecd47",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:21:00.000Z"
     },
     {
       "part_number": "PT1BL",
@@ -83924,9 +85070,18 @@
       "reorder_point": 48,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8176-a8f0-ef564ddc6f50",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:21:00.000Z"
     },
     {
       "part_number": "PT1BR",
@@ -83944,9 +85099,26 @@
       "reorder_point": 102,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8138-949d-c03aa2a20b77",
+          "code": "S1",
+          "group": "Storage",
+          "description": "IT storage, north wall",
+          "color": "#92400E",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8176-a8f0-ef564ddc6f50",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:22:00.000Z"
     },
     {
       "part_number": "PT1NI",
@@ -83964,9 +85136,26 @@
       "reorder_point": 99,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8138-949d-c03aa2a20b77",
+          "code": "S1",
+          "group": "Storage",
+          "description": "IT storage, north wall",
+          "color": "#92400E",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8176-a8f0-ef564ddc6f50",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:23:00.000Z"
     },
     {
       "part_number": "PT1SBL",
@@ -83992,10 +85181,18 @@
           "description": "Lighting shelf 2",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8110-9e1c-da8f4123e6bb",
+          "code": "L3",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81ab-88c5-edc231354824",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:23:00.000Z"
     },
     {
       "part_number": "PT1SBR",
@@ -84021,10 +85218,18 @@
           "description": "Lighting shelf 2",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8110-9e1c-da8f4123e6bb",
+          "code": "L3",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81ab-88c5-edc231354824",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:24:00.000Z"
     },
     {
       "part_number": "PT1SNI",
@@ -84050,10 +85255,18 @@
           "description": "Lighting shelf 2",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-8110-9e1c-da8f4123e6bb",
+          "code": "L3",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-81ab-88c5-edc231354824",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:24:00.000Z"
     },
     {
       "part_number": "PUF24AL",
@@ -84215,9 +85428,18 @@
       "reorder_point": 203,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8114-9957-c73232c3be6f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T18:23:00.000Z"
     },
     {
       "part_number": "RA1BR",
@@ -84235,9 +85457,18 @@
       "reorder_point": 350,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8114-9957-c73232c3be6f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T18:23:00.000Z"
     },
     {
       "part_number": "RA1NI",
@@ -84255,9 +85486,18 @@
       "reorder_point": 643,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8181-b1dc-e7b06a301e68",
+          "code": "H1",
+          "group": "Hardware Assembly",
+          "description": "Hardware racks (2), east wall",
+          "color": "#1A56C7",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8114-9957-c73232c3be6f",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T18:24:00.000Z"
     },
     {
       "part_number": "RB2BL",
@@ -84293,10 +85533,18 @@
           "description": "Orange shelves/floor in west area",
           "color": "#8A7A30",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-81e9-83f9-c301b56e15fa",
+          "code": "L4",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 4",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-816a-9afe-dead54e5129b",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:10:00.000Z"
     },
     {
       "part_number": "RB2BR",
@@ -84322,10 +85570,18 @@
           "description": "Lighting shelf 2",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-81e9-83f9-c301b56e15fa",
+          "code": "L4",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 4",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-816a-9afe-dead54e5129b",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:13:00.000Z"
     },
     {
       "part_number": "RB2NI",
@@ -84351,10 +85607,18 @@
           "description": "Lighting shelf 2",
           "color": "#B85C00",
           "floor_plan": "library-assets/floor-plan.pdf"
+        },
+        {
+          "id": "2b8ffa52-4c5b-81e9-83f9-c301b56e15fa",
+          "code": "L4",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 4",
+          "color": "#B85C00",
+          "floor_plan": "library-assets/floor-plan.pdf"
         }
       ],
       "family_id": "2ceffa52-4c5b-816a-9afe-dead54e5129b",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:10:00.000Z"
     },
     {
       "part_number": "RB2RB",
@@ -84374,9 +85638,18 @@
       "in_house_processes": [
         "Black Batch"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81ee-b03f-e445e296edd1",
+          "code": "P1",
+          "group": "Powder Coating",
+          "description": "Sorting table and racks, west wall",
+          "color": "#6B5BA8",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-816a-9afe-dead54e5129b",
-      "last_edited_at": "2026-12-04T07:34:00.000Z"
+      "last_edited_at": "2026-12-31T20:10:00.000Z"
     },
     {
       "part_number": "RE1_4-27",
@@ -84661,9 +85934,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8179-a80f-d84a49e417ec",
+          "code": "S2",
+          "group": "Storage",
+          "description": "Shop storage, north east corner of shop",
+          "color": "#92400E",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-818a-851b-ca254c783e0b",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:11:00.000Z"
     },
     {
       "part_number": "RO5_8x10",
@@ -85391,9 +86673,18 @@
       "reorder_point": 607,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81b4-8b01-c33b89d934db",
+          "code": "T1",
+          "group": "Testing",
+          "description": "Racks or tables in testing area",
+          "color": "#374151",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8134-956f-cc013c89b81e",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:34:00.000Z"
     },
     {
       "part_number": "SO1D-10",
@@ -85411,9 +86702,18 @@
       "reorder_point": 1071,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81b4-8b01-c33b89d934db",
+          "code": "T1",
+          "group": "Testing",
+          "description": "Racks or tables in testing area",
+          "color": "#374151",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8188-b132-e214ff772cb6",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:35:00.000Z"
     },
     {
       "part_number": "SO1D-24",
@@ -85431,9 +86731,18 @@
       "reorder_point": 3381,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81b4-8b01-c33b89d934db",
+          "code": "T1",
+          "group": "Testing",
+          "description": "Racks or tables in testing area",
+          "color": "#374151",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81fe-89b7-c6a002c4d438",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:35:00.000Z"
     },
     {
       "part_number": "SO1G",
@@ -85451,9 +86760,18 @@
       "reorder_point": 12,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81b4-8b01-c33b89d934db",
+          "code": "T1",
+          "group": "Testing",
+          "description": "Racks or tables in testing area",
+          "color": "#374151",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8163-ba40-f1f7d2f32841",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:36:00.000Z"
     },
     {
       "part_number": "SO1S",
@@ -85491,9 +86809,18 @@
       "reorder_point": 21,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-81b4-8b01-c33b89d934db",
+          "code": "T1",
+          "group": "Testing",
+          "description": "Racks or tables in testing area",
+          "color": "#374151",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8184-a1bb-fbd33072f1c1",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:36:00.000Z"
     },
     {
       "part_number": "SO2S",
@@ -85624,9 +86951,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8179-a80f-d84a49e417ec",
+          "code": "S2",
+          "group": "Storage",
+          "description": "Shop storage, north east corner of shop",
+          "color": "#92400E",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-817f-a464-cf2c59f5f4eb",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:11:00.000Z"
     },
     {
       "part_number": "SPC2AL",
@@ -85646,9 +86982,18 @@
       "in_house_processes": [
         "Powder Coat"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "id": "2b8ffa52-4c5b-8179-a80f-d84a49e417ec",
+          "code": "S2",
+          "group": "Storage",
+          "description": "Shop storage, north east corner of shop",
+          "color": "#92400E",
+          "floor_plan": "library-assets/floor-plan.pdf"
+        }
+      ],
       "family_id": "2ceffa52-4c5b-8162-8f02-fdd1b35d01cc",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:12:00.000Z"
     },
     {
       "part_number": "SR1BL",
@@ -86204,7 +87549,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-819b-a256-eb9d0312a384",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:38:00.000Z"
     },
     {
       "part_number": "ST1NI",
@@ -86233,7 +87578,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-819b-a256-eb9d0312a384",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:38:00.000Z"
     },
     {
       "part_number": "ST1RB",
@@ -86262,7 +87607,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-819b-a256-eb9d0312a384",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:38:00.000Z"
     },
     {
       "part_number": "ST2",
@@ -86300,9 +87645,18 @@
       "reorder_point": 287,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "3f0ffa52-4c5b-81bd-9b0f-dcce34c3b41e",
+          "code": "Back Wall",
+          "group": "Lighting Assembly",
+          "description": "Back wall shelves",
+          "color": "#B85C00",
+          "floor_plan": null
+        }
+      ],
       "family_id": "2ceffa52-4c5b-817c-9c49-dde396f49dc5",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T21:00:00.000Z"
     },
     {
       "part_number": "SU12x2",
@@ -86320,9 +87674,18 @@
       "reorder_point": 1109,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "3f0ffa52-4c5b-81bd-9b0f-dcce34c3b41e",
+          "code": "Back Wall",
+          "group": "Lighting Assembly",
+          "description": "Back wall shelves",
+          "color": "#B85C00",
+          "floor_plan": null
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81fc-8588-f9fdb6b426b8",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T21:01:00.000Z"
     },
     {
       "part_number": "SU6x1",
@@ -86389,9 +87752,18 @@
       "reorder_point": 197,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "3f0ffa52-4c5b-81bd-9b0f-dcce34c3b41e",
+          "code": "Back Wall",
+          "group": "Lighting Assembly",
+          "description": "Back wall shelves",
+          "color": "#B85C00",
+          "floor_plan": null
+        }
+      ],
       "family_id": "2ceffa52-4c5b-81ec-9723-c817249f56e4",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T21:00:00.000Z"
     },
     {
       "part_number": "SW2W",
@@ -86420,7 +87792,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-812f-8a56-dacf7d92e27f",
-      "last_edited_at": "2026-12-04T07:30:00.000Z"
+      "last_edited_at": "2026-12-31T20:39:00.000Z"
     },
     {
       "part_number": "SW4",
@@ -86449,7 +87821,7 @@
         }
       ],
       "family_id": "2ceffa52-4c5b-813f-9ec0-ff66646d1696",
-      "last_edited_at": "2026-12-29T19:00:00.000Z"
+      "last_edited_at": "2026-12-31T20:39:00.000Z"
     },
     {
       "part_number": "SW5",
@@ -86467,9 +87839,18 @@
       "reorder_point": null,
       "raw_input": null,
       "in_house_processes": [],
-      "locations": [],
+      "locations": [
+        {
+          "id": "3f0ffa52-4c5b-81f8-a5e0-c36b7e78e9fd",
+          "code": "L3E",
+          "group": "Lighting Assembly",
+          "description": "Lighting shelf 3, end cap",
+          "color": "#B85C00",
+          "floor_plan": null
+        }
+      ],
       "family_id": "42fffa52-4c5b-8158-85df-dc225ece530f",
-      "last_edited_at": "2026-12-07T23:45:00.000Z"
+      "last_edited_at": "2026-12-31T20:40:00.000Z"
     },
     {
       "part_number": "SWR1F",
